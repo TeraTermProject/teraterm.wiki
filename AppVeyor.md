@@ -3,7 +3,9 @@
 ## 使い分け
 
 ### project: [snapshot](https://ci.appveyor.com/project/teraterm/snapshot)
-ブランチチェック用
+ブランチ用
+
+ブランチを切って修正をし、ビルドした artifacts の URL を issue に書くと、修正チェックをお願いしやすい
 
 - slug: snapshot
 - image: Visual Studio 2022
