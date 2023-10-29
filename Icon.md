@@ -5,18 +5,18 @@
 ### T (Tera Term)
 | icon file                            | icon name       | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
 |--------------------------------------|-----------------|-----------|-----------|-------------|------------|------------|------------|
-| teraterm\common\teraterm.ico         | TTERM (default) | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\common\teraterm.ico         | TTERM (default) | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 | teraterm\common\teraterm_classic.ico | TTERM_CLASSIC   | BMP       | BMP       | -           | -          | -          | -          |
-| teraterm\common\teraterm_3d.ico      | TTERM_3D        | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
-| teraterm\common\teraterm_flat.ico    | TTERM_FLAT      | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\common\teraterm_3d.ico      | TTERM_3D        | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
+| teraterm\common\teraterm_flat.ico    | TTERM_FLAT      | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 
 ### VT (VT Window)
 | icon file                      | icon name    | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
 |--------------------------------|--------------|-----------|-----------|-------------|------------|------------|------------|
-| teraterm\common\vt.ico         | VT (default) | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\common\vt.ico         | VT (default) | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 | teraterm\common\vt_classic.ico | VT_CLASSIC   | BMP       | BMP       | -           | -          | -          | -          |
-| teraterm\common\vt_3d.ico      | VT_3D        | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
-| teraterm\common\vt_flat.ico    | VT_FLAT      | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\common\vt_3d.ico      | VT_3D        | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
+| teraterm\common\vt_flat.ico    | VT_FLAT      | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 
 ### TEK (TEK Windows)
 | icon file               | icon name | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
@@ -26,14 +26,14 @@
 ### M (Macro)
 | icon file                          | icon name | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
 |------------------------------------|-----------|-----------|-----------|-------------|------------|------------|------------|
-| teraterm\ttpmacro\ttmacro.ico      | -         | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
-| teraterm\ttpmacro\ttmacro_3d.ico   | -         | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
-| teraterm\ttpmacro\ttmacro_flat.ico | -         | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\ttpmacro\ttmacro.ico      | -         | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
+| teraterm\ttpmacro\ttmacro_3d.ico   | -         | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
+| teraterm\ttpmacro\ttmacro_flat.ico | -         | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 
 ### MF (Macro File)
 | icon file                      | icon name | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
 |--------------------------------|-----------|-----------|-----------|-------------|------------|------------|------------|
-| teraterm\ttpmacro\ttmacrof.ico | -         | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\ttpmacro\ttmacrof.ico | -         | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 
 ### keycode
 | icon file                    | icon name | 4bit 48px | 4bit 32px | 4bit 16px |
@@ -43,11 +43,11 @@
 ### TTSSH
 | icon file                              | icon name       | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
 |----------------------------------------|-----------------|-----------|-----------|-------------|------------|------------|------------|
-| teraterm\ttpmacro\ttsecure.ico         | flat2 (default) | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\ttpmacro\ttsecure.ico         | flat2 (default) | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 | teraterm\ttpmacro\ttsecure_classic.ico | classic         | BMP       | BMP       | -           | -          | -          | -          |
-| teraterm\ttpmacro\ttsecure_yellow.ico  | yellow          | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
-| teraterm\ttpmacro\ttsecure_green.ico   | green           | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
-| teraterm\ttpmacro\ttsecure_flat.ico    | flat            | BMP       | BMP       | BMP         | BMP        | BMP        | BMP        |
+| teraterm\ttpmacro\ttsecure_yellow.ico  | yellow          | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
+| teraterm\ttpmacro\ttsecure_green.ico   | green           | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
+| teraterm\ttpmacro\ttsecure_flat.ico    | flat            | BMP       | BMP       | PNG         | PNG        | PNG        | PNG        |
 
 ### TeraTerm Menu
 | icon file            | icon name | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
@@ -57,7 +57,7 @@
 ### Cygterm+
 | icon file                  | icon name | 4bit 32px | 4bit 16px | 32bit 256px | 32bit 48px | 32bit 32px | 32bit 16px |
 |----------------------------|-----------|-----------|-----------|-------------|------------|------------|------------|
-| cygwin\cygterm\cygterm.ico | CYGTERM   | BMP       | BMP       | -           | BMP        | BMP        | BMP        |
+| cygwin\cygterm\cygterm.ico | CYGTERM   | BMP       | BMP       | -           | png        | png        | png        |
 
 
 ## 4bit アイコン
