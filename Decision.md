@@ -62,7 +62,7 @@
   - 「最新」を使うことになっているもので、最新にしたことで不具合が出た場合には協議する
 
 
-# その他細かい点
+## その他細かい点
 - メモリの解放
   - 動的に確保したメモリはプログラム終了時に自動的に解放されるが、できるだけ使わなくなった時点で解放する [ttssh2-dev 407](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-May/000406.html)
   - 意図的に解放しないようにしているものは、コメントを書いておく [ttssh2-dev 407](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-May/000406.html)
