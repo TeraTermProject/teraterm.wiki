@@ -5,6 +5,7 @@
   - main
 - 開発ツール
   - 最新の Visual Studio [ttssh2-devel 4788](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004788.html), [4794](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004794.html)
+    - Visual Studio 2022（2023年10月現在）
     - リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)
   - 最新の Windows SDK
     - リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)
