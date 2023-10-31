@@ -23,7 +23,7 @@ Tera Term のリリースでは、一つの操作でインストーラとポー�
 1. "libs/download.cmake" を実行し、ライブラリのソースをダウンロードする
 2. "libs/buildall.bat" を実行し、ライブラリがビルドされる（すでにビルドされていればリビルドされない）
 3. ビルド
-   1. RELEASE#1 の場合（svn のチェックアウト元が tags/ 配下の場合）
+   1. RELEASE=1 の場合
     - "build.bat rebuild" が実行される
       - "libs/buildall.bat" が実行される（すでにビルドされているのでリビルドされない）
       - buildtools\svnrev\svnrev.bat が実行される（SVN リビジョンが上がっていれば teraterm/ttpdlg/svnversion.h が更新される）
