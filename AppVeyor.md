@@ -1,30 +1,31 @@
 # AppVeyor
 
-## 使い分け
+## AppVeyor プロジェクトの使い分け
 
-### project: [snapshot](https://ci.appveyor.com/project/teraterm/snapshot)
+### github-snapshot
+
 ブランチ用
 
-ブランチを切って修正をし、ビルドした artifacts の URL を issue に書くと、修正チェックをお願いしやすい
+ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの) を issue に書くと、修正チェックをお願いしやすい
 
 - slug: snapshot
 - image: Visual Studio 2022
 - Default branch: #2-move_to_github
 - yml: ci_scripts/appveyor_vs2022_bat.yml
 
-チェックしたいブランチ名に変更してビルドする
+"Default branch" と "Custom configuration .yml file name" に、チェックしたいブランチ名を入れてビルドする
 
-yml には https://ttssh2.osdn.jp/tmp/appveyor_vs2022_bat.yml のようにリポジトリ外ファイルを指定することも可能
+### [github-main](https://ci.appveyor.com/project/teraterm/github-main)
 
-### project: [main](https://ci.appveyor.com/project/teraterm/main)
-main確認用
+mainがビルドできる状態かの確認用
 
 - slug: main
 - image: Visual Studio 2022
 - Default branch: main
 - yml: ci_scripts/appveyor_vs2022_bat.yml
 
-### project: release
+### github-release
+
 リリース用
 
 - slug: release
@@ -32,14 +33,12 @@ main確認用
 - Default branch: v5.0
 - yml: ci_scripts/appveyor_release_bat.yml
 
-そのときリリースしたいタグを指定してビルドする
+"Default branch" と "Custom configuration .yml file name" に、そのときリリースしたいタグを指定してビルドする
 
 
 ## メモ
 * trunk の Build worker image が Visual Studio 2019 だけど大丈夫？
   * yml の image は AppVeyor の Setting の "Build worker image" より強い？
-* daily で nightly build をつくるなら（もしくは commit をトリガーに自動ビルドするなら）slug を trunk にしたい
-* リリース専用 project を作る？リリースごとに project をつくる？それとも今ある project を使い回す？
 
 
 ## 過去の設定
