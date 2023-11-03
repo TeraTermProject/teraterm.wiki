@@ -2,18 +2,20 @@
 
 ## AppVeyor プロジェクトの使い分け
 
-### github-snapshot
+### [github-snapshot](https://ci.appveyor.com/project/teraterm/github-snapshot)
 
-ブランチ用
+ブランチのsnapshot作成用
 
-ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの) を issue に書くと、修正チェックをお願いしやすい
+"Default branch" と "Custom configuration .yml file name" を、チェックしたいブランチ名に変えてビルドする
+
+ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの。[こう](https://ci.appveyor.com/project/teraterm/github-snapshot/build/artifacts) ではなく [こう](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/48432445)) を issue に書くと、修正チェックをお願いしやすい
 
 - slug: snapshot
 - image: Visual Studio 2022
-- Default branch: #2-move_to_github
+- Default branch: #2-move_to_github (例)
 - yml: ci_scripts/appveyor_vs2022_bat.yml
 
-"Default branch" と "Custom configuration .yml file name" に、チェックしたいブランチ名を入れてビルドする
+タグ名に `#` を使っている場合は、yml の URL では `%23` にしないといけないので注意すること
 
 ### [github-main](https://ci.appveyor.com/project/teraterm/github-main)
 
@@ -24,7 +26,7 @@ mainがビルドできる状態かの確認用
 - Default branch: main
 - yml: ci_scripts/appveyor_vs2022_bat.yml
 
-### github-release
+### [github-release](https://ci.appveyor.com/project/teraterm/github-release)
 
 リリース用
 
