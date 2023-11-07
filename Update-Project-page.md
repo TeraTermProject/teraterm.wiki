@@ -31,6 +31,26 @@ popd
 /home/groups/t/tt/ttssh2/bin/manual-checkout.sh
 ```
 
+スクリプト
+
+```
+#!/bin/sh
+
+BASEDIR=/home/groups/t/tt/ttssh2/htdocs/manual
+SUBDIR="4/ja 4/en 5/ja 5/en"
+SVN_OPT="--accept theirs-full"
+
+/usr/bin/tty -s || SVN_OPT="$SVN_OPT -q"
+
+umask 002
+
+for sub in $SUBDIR; do
+        cd $BASEDIR/$sub
+        /usr/bin/svn update $SVN_OPT
+done
+```
+
+
 ## 参照
 
 - シェルサーバへのログインについては[シェルサーバーが提供するサービスとその利用方法](https://osdn.net/docs/ShellServer)を参照
