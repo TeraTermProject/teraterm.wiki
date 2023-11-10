@@ -6,4 +6,6 @@
 | Releases     | https://github.com/TeraTermProject/teraterm/releases |
 | BTS          | https://github.com/TeraTermProject/teraterm/issues   |
 | Wiki         | https://github.com/TeraTermProject/teraterm/wiki     |
+| Twitter(X)   | https://twitter.com/Tera_Term                        |
 | dev ML       | https://lists.osdn.me/mailman/listinfo/ttssh2-dev    |
+| users ML     | https://lists.osdn.me/mailman/listinfo/ttssh2-users  |
