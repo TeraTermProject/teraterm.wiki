@@ -15,6 +15,8 @@
      - 2022 であれば 7-になる [ttssh2-dev 112](https://osdn.net/projects/ttssh2/lists/archive/dev/2021-November/000111.html)
  - プロジェクトからのリリース
    - 最新の Visual Studio でビルドした1つのみ [ttssh2-devel 4757](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-December/004757.html), [4759](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-December/004759.html), [4769](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004769.html), [4770](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004770.html), [4771](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004771.html), [4773](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004773.html), [4776](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004776.html)
+- リリース間隔
+   - 2/8/月の年2回 [#23 リリース間隔について](https://github.com/TeraTermProject/teraterm/issues/23#issuecomment-1803944516)
 - ライブラリ
   - Oniguruma 最新
    - PuTTY 最新 [ttssh2-devel 4748](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-November/004748.html), [4759](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-December/004759.html)
