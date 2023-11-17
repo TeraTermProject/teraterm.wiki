@@ -1,6 +1,6 @@
 |                     | URL                                                  |
 | ------------------- | ---------------------------------------------------- |
-| Web site            | https://ttssh2.osdn.jp/                              |
+| Web site            | https://teratermproject.github.io/                   |
 | Project             | https://github.com/TeraTermProject                   |
 | Repository          | https://github.com/TeraTermProject/teraterm          |
 | Releases            | https://github.com/TeraTermProject/teraterm/releases |
