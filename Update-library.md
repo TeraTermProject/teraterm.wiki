@@ -15,6 +15,8 @@
     - バージョンチェックに使うファイルのハッシュ値を手元で求める。
 - libs/xxx.cmake（cmake ビルド用）
   - SRC_ARC_HASH_SHA256 を変更する
+- TeraTermProject/update_website の add/manual 以下
+  - ライセンスファイルに変更があれば差し替える
 
 注: PuTTY は zip と tar.gz でソースファイルの改行コードが異なり version.h の CHECK_HASH が異なるため、必ず tar.gz のアーカイブを用いること。
 
