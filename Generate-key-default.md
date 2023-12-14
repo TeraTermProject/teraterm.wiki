@@ -26,6 +26,7 @@
    following NIST Special Publication 800-57's guidance for a
    128-bit equivalent symmetric security level.
 
+2023-09-04 http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/usr.bin/ssh/ssh-keygen.c#rev1.471
 2023-10-04 OpenSSH 9.5 https://www.openssh.com/txt/release-9.5
  * ssh-keygen(1): generate Ed25519 keys by default. Ed25519 public keys
    are very convenient due to their small size. Ed25519 keys are
