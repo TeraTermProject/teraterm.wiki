@@ -32,6 +32,7 @@ DontUseFontDialog=OFF
 ```
 
 - ONにすると 'ChooseFontDlg' フックが動作しなくなる
+- Tera Term ソースツリー内では'ChooseFontDlg' フックを使用しているプラグインは存在しない
 
 ### 設定 - その他の設定 にタブのツリーを表示する
 
