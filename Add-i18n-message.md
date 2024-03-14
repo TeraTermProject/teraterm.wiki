@@ -7,15 +7,17 @@
   - 英語のメッセージファイル
     - [英語のメッセージを追加する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-59187c53d9db667b49e1a5ae1947048c19b9a99219f362c22062342ea7b4c70fR467)
     - [メッセージの更新日として今日を記述する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-59187c53d9db667b49e1a5ae1947048c19b9a99219f362c22062342ea7b4c70fR1)
+    - 機能追加時に更新されるので最終翻訳日はない
     - 英語のメッセージファイルはプログラムから読み込まれないが、他の言語ファイルへ翻訳するときの参考となる
   - 日本語のメッセージファイル
     - [日本語に翻訳したメッセージを追加する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-cb4b9909a214029abb96a99b4b9ee665c904810deec9e48473044bd67feb9d0bR467)
     - [メッセージの更新日として今日を記述する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-cb4b9909a214029abb96a99b4b9ee665c904810deec9e48473044bd67feb9d0bR1)
+    - 機能追加時に更新されるので最終翻訳日はない
   - 他の言語のメッセージファイル（翻訳できない場合）
     - [英語のメッセージを追加する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-4f923d892ffb94e005f2c353a13cf6995bdeea3d29cc141a7fc06ebcfdc3fbc5R468)
     - [メッセージの更新日として今日を記述する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-4f923d892ffb94e005f2c353a13cf6995bdeea3d29cc141a7fc06ebcfdc3fbc5R1)
     - 翻訳はアップデートされていないので[最終翻訳日は更新しない](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-4f923d892ffb94e005f2c353a13cf6995bdeea3d29cc141a7fc06ebcfdc3fbc5R2)
   - 他の言語のメッセージファイル（すでにあるメッセージの翻訳のみを行う場合）
-    - 英語のメッセージ（すでに存在するはず）を target language のメッセージにに変更する
+    - 英語のメッセージ（すでに存在するはず）を target language のメッセージに変更する
     - メッセージの更新日は更新しない
     - 最終翻訳日を更新する
