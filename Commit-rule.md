@@ -1,36 +1,12 @@
 # コミットルールについて
 
-## コンポーネントのバージョン
-Tera Term, TTSSH, TTProxyなどのバージョン情報を上げるタイミングは決められています。
-ドキュメントの「[リリースの手順](https://teratermproject.github.io/manual/5/ja/reference/develop-release.html)」を参照してください。
-
-## コミット禁止(コードフリーズ)期間
-
-- リリース予定日の週にRC版が提供されるため、リリース予定日から約一週間前をコードフリーズとし、大きな修正は入れないものとする。
-- コードフリーズ期間中はバグ修正のみ行う。
-- ドキュメントに関してはリリース直前まで修正可能。
-
-ドキュメントの「[コードフリーズについて](https://teratermproject.github.io/manual/5/ja/reference/develop-release.html#code-freeze)」を参照してください。
-
-
-## 言語ファイル(.lng)
--  lng ファイルを更新した場合は、1行目の「Updated by TeraTerm Project」の日付を更新する。
-- 1行目の「TeraTerm Project 最終更新日」より 2行目の「最終翻訳日」が古い場合は「未翻訳部分がある」、つまり言語ファイルのメンテナンスが必要であることを表せるようになっています。
-
-Wikiの「[国際化メッセージの追加](https://github.com/TeraTermProject/teraterm/wiki/Add-i18n-message)」を参照してください。
-
-
-## ビルド確認
-
-Wikiの「[AppVeyor](https://github.com/TeraTermProject/teraterm/wiki/AppVeyor)」を参照してください。
-
-
 ## ブランチとコミット
 
-修正をする場合は基本的にはブランチを作成する。
-- ブランチになっていれば AppVeyor でビルドできる
+修正する場合は基本的にはブランチを作成する。
+- ブランチになっていれば（並行して進行中の別の機能を除いた）その機能の修正だけを進められる
 - 修正途中で他の人に見てもらい、その後さらに修正が入ることもあるので、ブランチになっていると管理しやすい
-- コードのみ修正していてドキュメントがまだない、というような不完全な状態でマージしてはならない
+- その機能だけを追加したバイナリを AppVeyor でビルドできる
+- コードのみ修正していてドキュメントがまだない、まだ翻訳が終わっていない、というような不完全な状態でマージしてはならない
 
 軽微な修正で、1コミットで完結するような場合はブランチを作らなくてもよい。
 
@@ -46,6 +22,8 @@ cf. https://github.com/TeraTermProject/osdn-download/issues/13
 考えられること
 - コンフリクトが起こる
 - さらに修正が必要/修正しなければならないファイルが足りない（ドキュメント/変更履歴）
+
+cf. https://github.com/TeraTermProject/teraterm/issues/178
 
 
 ## コミットメッセージ
@@ -93,3 +71,29 @@ XXXという問題を修正した。
 ソースコードのコードレビュー(クロスレビュー・クロスチェック)は行わない。
 
 コミットしたコードがかならずチェックされるわけではないため、コードレビューが必要な場合は、別途依頼を出すこと。
+
+
+## コンポーネントのバージョン
+Tera Term, TTSSH, TTProxyなどのバージョン情報を上げるタイミングは決められています。
+ドキュメントの「[リリースの手順](https://teratermproject.github.io/manual/5/ja/reference/develop-release.html)」を参照してください。
+
+
+## コミット禁止(コードフリーズ)期間
+
+- リリース予定日の週にRC版が提供されるため、リリース予定日から約一週間前をコードフリーズとし、大きな修正は入れないものとする。
+- コードフリーズ期間中はバグ修正のみ行う。
+- ドキュメントに関してはリリース直前まで修正可能。
+
+ドキュメントの「[コードフリーズについて](https://teratermproject.github.io/manual/5/ja/reference/develop-release.html#code-freeze)」を参照してください。
+
+
+## 言語ファイル(.lng)
+-  lng ファイルを更新した場合は、1行目の「Updated by TeraTerm Project」の日付を更新する。
+- 1行目の「TeraTerm Project 最終更新日」より 2行目の「最終翻訳日」が古い場合は「未翻訳部分がある」、つまり言語ファイルのメンテナンスが必要であることを表せるようになっています。
+
+Wikiの「[国際化メッセージの追加](https://github.com/TeraTermProject/teraterm/wiki/Add-i18n-message)」を参照してください。
+
+
+## ビルド確認
+
+Wikiの「[AppVeyor](https://github.com/TeraTermProject/teraterm/wiki/AppVeyor)」を参照してください。
