@@ -8,7 +8,7 @@ introduces plugins that are not included in the Tera Term source tree.
     - WinSCPを起動するランチャープラグイン
 - [Web](https://github.com/hkanou/TTXSamples/tree/main)
 - Auther
-    - hkanou
+    - [hkanou](https://github.com/hkanou)
 
 ### このページの情報について
 
