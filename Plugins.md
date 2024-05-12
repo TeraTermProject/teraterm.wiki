@@ -1,6 +1,6 @@
-Tera Term のソースツリー外のプラグインの紹介です。
+TeraTerm Project ではなく、外部の作者によるプラグインの紹介です。
 
-introduces plugins that are not included in the Tera Term source tree.
+introduces plugins that are not made by TeraTerm Project.
 
 ## TTXWinSCP.dll
 
