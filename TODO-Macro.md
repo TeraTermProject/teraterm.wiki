@@ -49,6 +49,16 @@ ttmdef.h で定義されている
   - 読み込んだ後に最初にラベルの一覧を作るため(見切っていない)
   - エラーが出るのが正しいと思う。コメントではないのにエラーにならないことがあり、そのほうがおかしいと思う。
 
+### 文字コード
+
+- [マクロでファイルを読み書きする際、文字コードを指定できるようにする](https://github.com/TeraTermProject/teraterm/issues/190#top)
+
+### 変数に NULL を含められない
+
+- [仕様](https://teratermproject.github.io/manual/5/ja/macro/syntax/types.html) で NULL は含められない
+- ttpmacroとのやりとりで NULL 終端文字列を想定している cf. [ソース](https://github.com/TeraTermProject/teraterm/blob/c7ce43608e0e2844e148b88cfadb9a96cebaba01/teraterm/ttpmacro/ttmdde.c#L395)
+
+
 ## 完了
 
 - Unicode化
