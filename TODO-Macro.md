@@ -57,6 +57,7 @@ ttmdef.h で定義されている
 
 - [仕様](https://teratermproject.github.io/manual/5/ja/macro/syntax/types.html) で NULL は含められない
 - ttpmacroとのやりとりで NULL 終端文字列を想定している cf. [ソース](https://github.com/TeraTermProject/teraterm/blob/c7ce43608e0e2844e148b88cfadb9a96cebaba01/teraterm/ttpmacro/ttmdde.c#L395)
+- 対応するには SSH のように LEN + DATA で管理する必要がありそう
 
 
 ## 完了
