@@ -14,7 +14,7 @@ https://osdn.net/projects/ttssh2/ticket/43469, https://osdn.net/ticket/download.
  * hmac-ripemd160@openssh.com
  * hmac-ripemd160-etm@openssh.com
 
-[legacy なアルゴリズムがデフルトで無効](https://wiki.openssl.org/index.php/OpenSSL_3.0#Providers)になっているため。
+[legacy なアルゴリズムがデフォルトで無効](https://wiki.openssl.org/index.php/OpenSSL_3.0#Providers)になっているため。
 
 r10647にて、これらが有効になるようにした。
 
@@ -31,7 +31,7 @@ cf. https://osdn.net/projects/ttssh2/ticket/45656#comment:1412:45656:1680130841
 
 ### LibreSSL 3.5.0 - 3.7.0 の注意点
 
-構造体が opaque になったため、ssh_aes_ctr(), ssh_des3_ctr(), ssh_bf_ctr(), ssh_cast5_ctr(), ssh_camellia_ctr() の[https://osdn.net/projects/ttssh2/ticket/45656 ビルドが通らない]。
+構造体が opaque になったため、ssh_aes_ctr(), ssh_des3_ctr(), ssh_bf_ctr(), ssh_cast5_ctr(), ssh_camellia_ctr() の[ビルドが通らない](https://osdn.net/projects/ttssh2/ticket/45656)。
 
 LibreSSL 3.7.1 から EVP_CIPHER_meth_* 関数が追加されたため、OpenSSL と同じように EVP_CIPHER_meth_* 関数を使って暗号を使うことができる。
 
