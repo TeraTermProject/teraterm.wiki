@@ -6,8 +6,8 @@ RFC9142
 
 | Key Exchange Method Name             | Reference       | Previous Recommendation | RFC 9142 Implement | TTSSH                                      |
 |--------------------------------------|-----------------|-------------------------|--------------------|--------------------------------------------|
-| curve25519-sha256                    | RFC8731         | none                    | SHOULD             | No<br>requested #36081                     |
-| curve448-sha512                      | RFC8731         | none                    | MAY                | No<br>requested #36081                     |
+| curve25519-sha256                    | RFC8731         | none                    | SHOULD             | No<br>requested #36081, [#89](https://github.com/TeraTermProject/teraterm/issues/89)                |
+| curve448-sha512                      | RFC8731         | none                    | MAY                | No<br>requested #36081, [#89](https://github.com/TeraTermProject/teraterm/issues/89)                |
 | diffie-hellman-group-exchange-sha1   | RFC4419,RFC8270 | none                    | SHOULD NOT         | Yes 2004-11-07 TTSSH 1.00 beta1<br>disabled by default 2023-10-15 Tera Term 5.0 (TTSSH 3.0) |
 | diffie-hellman-group-exchange-sha256 | RFC4419,RFC8270 | none                    | MAY                | Yes 2011-03-05 Tera Term 4.69 (TTSSH 2.56) |
 | diffie-hellman-group1-sha1           | RFC4253         | MUST                    | SHOULD NOT         | Yes 2004?<br>disabled by default 2023-10-15 Tera Term 5.0 (TTSSH 3.0) |
