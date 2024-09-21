@@ -66,6 +66,26 @@ XXXという問題を修正した。
 チケット#12345
 ```
 
+## こうなっているとソースから PR, issue が追いやすいという例
+
+- https://github.com/TeraTermProject/teraterm/blob/main/teraterm/common/ttlib_static_cpp.cpp
+  - https://github.com/TeraTermProject/teraterm/blob/10737e5635d19654a2d43a308d7b1eb851e1e3cb/teraterm/common/ttlib_static_cpp.cpp#L1441
+  - https://github.com/TeraTermProject/teraterm/blame/10737e5635d19654a2d43a308d7b1eb851e1e3cb/teraterm/common/ttlib_static_cpp.cpp#L1441
+- https://github.com/TeraTermProject/teraterm/commit/638fc9d311d0ff77b21bfed989ad559803a42421
+
+または
+
+- https://github.com/TeraTermProject/teraterm/commits/main/
+- https://github.com/TeraTermProject/teraterm/commit/e1ce9eaf62cfa108be17ab232f4cb10c6d1019cc
+
+から
+
+- https://github.com/TeraTermProject/teraterm/pull/329
+- https://github.com/TeraTermProject/teraterm/issues/303
+
+参考 cf. https://github.com/TeraTermProject/teraterm/issues/178#issuecomment-2020027091
+
+
 ## コードレビュー
 
 ソースコードのコードレビュー(クロスレビュー・クロスチェック)は行わない。
