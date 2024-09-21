@@ -12,16 +12,27 @@
 
 cf. https://github.com/TeraTermProject/osdn-download/issues/13
 
+### コンフリクトが起きた場合
+
+WebEditor で解決すると、Shift_JIS のファイルが UTF-8 に変換されてしまう。
+
+- https://github.com/TeraTermProject/teraterm/issues/178#issuecomment-2037368565
+- https://github.com/TeraTermProject/teraterm/issues/178#issuecomment-2313665271
 
 ## 外部からの PR
 
-- fork した先のブランチで修正してもらう
+- fork した先でブランチを作ってもらい、そこで修正してもらう
 - PR を出してもらう（TeraTermProject:main への PR になる）
 - マージする
 
-考えられること
+### 考えられること
 - コンフリクトが起こる
-- さらに修正が必要/修正しなければならないファイルが足りない（ドキュメント/変更履歴）
+  - 修正（upstream/main のマージ）をお願いする
+- さらに修正が必要/修正しなければならない・ファイルが足りない（ドキュメント/変更履歴）状態で PR されてしまう
+  - 修正をお願いする
+
+### その他
+- Require approvals は使わない
 
 cf. https://github.com/TeraTermProject/teraterm/issues/178
 
@@ -57,13 +68,12 @@ SSH2接続でXXXした時にTTSSHが落ちる問題を修正した。
 ```
 
 
-(2)チケットに関連するコミットはチケット番号を記載する
+(2)チケットに関連するコミットメッセージにはissue番号を記載する
 
-コミットメッセージにチケットへのリンクが自動的に張られるからである。
+GitHub でソースを見たときに、コミットメッセージからissueへリンクが自動的に張られるからである。
 
 ```
-XXXという問題を修正した。
-チケット#12345
+XXXという問題を修正した。 #12345
 ```
 
 ## こうなっているとソースから PR, issue が追いやすいという例
