@@ -23,17 +23,6 @@ VTWinがアクティブの時、1st, 2nd キーを連続して押すと
 
 TERATERM.INI の Experimental セクション
 
-### 設定 - フォント でその他の設定のフォントタブを表示する
-
-デフォルト
-```
-[Experimental]
-DontUseFontDialog=OFF
-```
-
-- ONにすると 'ChooseFontDlg' フックが動作しなくなる
-- Tera Term ソースツリー内では'ChooseFontDlg' フックを使用しているプラグインは存在しない
-
 ### 設定 - その他の設定 にタブのツリーを表示する
 
 デフォルト
