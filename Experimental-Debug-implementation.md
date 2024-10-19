@@ -39,5 +39,5 @@ DontUseFontDialog=OFF
 デフォルト
 ```
 [Experimental]
-TreeProprtySheet=OFF
+TreePropertySheet=OFF
 ```
