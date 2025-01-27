@@ -1,7 +1,7 @@
-## Notepad++ Syntax Highlighting
+## [Notepad++](https://notepad-plus-plus.org/) Syntax Highlighting
 
 - 概要/summary
-    - [Notepad++](https://notepad-plus-plus.org/) [Syntax Highlighting - User Defined Languages](https://npp-user-manual.org/docs/user-defined-language-system/) for TeraTerm Macro Language
+    - Notepad++ [Syntax Highlighting - User Defined Languages](https://npp-user-manual.org/docs/user-defined-language-system/) for TeraTerm Macro Language
 - [Web](https://github.com/lindhardt/TeraTerm_TTL_Language_file)
 - Auther
     - [lindhardt](https://github.com/lindhardt)
