@@ -1,9 +1,7 @@
-## TeraTerm Macro Language File for Notepad++
+## Notepad++ Syntax Highlighting
 
 - 概要/summary
-    - TTL file for Notepad++
-- File
-    - [TeraTerm.Macro.Language.TTL.xml.txt](https://github.com/user-attachments/files/18550470/TeraTerm.Macro.Language.TTL.xml.txt)
-- [Web](https://github.com/TeraTermProject/teraterm/issues/238)
+    - [Notepad++](https://notepad-plus-plus.org/) [Syntax Highlighting - User Defined Languages](https://npp-user-manual.org/docs/user-defined-language-system/) for TeraTerm Macro Language
+- [Web](https://github.com/lindhardt/TeraTerm_TTL_Language_file)
 - Auther
     - [lindhardt](https://github.com/lindhardt)
