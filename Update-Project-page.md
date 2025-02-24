@@ -49,5 +49,13 @@
 ## 更新手順
 
 - https://github.com/TeraTermProject/web または https://github.com/TeraTermProject/teraterm/main/doc を修正します。
-- 毎日 Action により自動更新されます cf. https://github.com/TeraTermProject/update_website/blob/main/.github/workflows/update_website.yml
-  - または https://github.com/TeraTermProject/update_website/actions/workflows/update_website.yml からワークフローを実行します。
+- 毎日 Action により自動更新されます
+  - cf. https://github.com/TeraTermProject/update_website/blob/main/.github/workflows/update_website.yml
+  - 定期的にワークフローを有効にする必要があります
+    - 60日間なんのアクティビティもないとワークフローが無効化されるため
+- または手動更新します。
+  - https://github.com/TeraTermProject/update_website/actions/workflows/update_website.yml からワークフローを実行します。
+- 定期的に personal access token の更新が必要です
+  - TeraTermProject.github.io へのコピーで git commit しているため
+  - https://github.com/TeraTermProject/update_website/settings/secrets/actions
+  - GIT_REPOSITORY = GIT_REPOSITORY=https://<username>:<token>@github.com/TeraTermProject/TeraTermProject.github.io.git
