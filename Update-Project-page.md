@@ -56,6 +56,6 @@
 - または手動更新します。
   - https://github.com/TeraTermProject/update_website/actions/workflows/update_website.yml からワークフローを実行します。
 - 定期的に personal access token の更新が必要です
-  - TeraTermProject.github.io へのコピーで git commit しているため
+  - TeraTermProject.github.io の更新で git commit しているため
   - https://github.com/TeraTermProject/update_website/settings/secrets/actions
   - GIT_REPOSITORY=https://(username):(token)@github.com/TeraTermProject/TeraTermProject.github.io.git
