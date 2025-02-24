@@ -58,4 +58,4 @@
 - 定期的に personal access token の更新が必要です
   - TeraTermProject.github.io へのコピーで git commit しているため
   - https://github.com/TeraTermProject/update_website/settings/secrets/actions
-  - GIT_REPOSITORY = GIT_REPOSITORY=https://<username>:<token>@github.com/TeraTermProject/TeraTermProject.github.io.git
+  - GIT_REPOSITORY=https://(username):(token)@github.com/TeraTermProject/TeraTermProject.github.io.git
