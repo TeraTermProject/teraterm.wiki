@@ -9,7 +9,7 @@
 |1.7|×|○|×|
 |1.7 64bit|×|×|○|
 
-※2013年2月に Cygwin 1.5 はサイトから削除されたため、Cygwin 1.5 環境を新規に構築することは難しい
+※2013年2月に Cygwin 1.5 はサイトから削除されたため、Cygwin 1.5 環境を新規に構築することは難しい<br>
 http://cygwin.com/ml/cygwin/2013-02/msg00073.html
 
 ## Visual Studio
@@ -43,9 +43,9 @@ http://cygwin.com/ml/cygwin/2013-02/msg00073.html
 |2019|×|×|○|×|○|○|-|
 |2022|×|×|×|×|×|○|○|
 
-https://www.microsoft.com/ja-jp/dev/support/tools.aspx
-http://www.microsoft.com/ja-jp/download/details.aspx?id=40763
-https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements
+https://www.microsoft.com/ja-jp/dev/support/tools.aspx<br>
+http://www.microsoft.com/ja-jp/download/details.aspx?id=40763<br>
+https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<br>
 特定のマイナーバージョンの Visual Studio Community Edition をインストールする方法 [https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html ttssh2-dev 371]
 
 ### Visual Studio でビルドしたバイナリの動作する環境
@@ -147,4 +147,5 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 |Vista SP2|2018/4/11|
 |7 SP1|2020/1/14|
 |8.1|2023/1/10|
-|10||
+|10|2025/10/14|
+|11||
