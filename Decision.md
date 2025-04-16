@@ -2,9 +2,9 @@
 
 ## Tera Term 5.x
 ### ブランチ
-- main [issue371](https://github.com/TeraTermProject/teraterm/issues/371)
+- main [issue 371](https://github.com/TeraTermProject/teraterm/issues/371)
   - 定期リリース用ブランチ
-- stable_5_x [issue371](https://github.com/TeraTermProject/teraterm/issues/371)
+- stable_5_x [issue 371](https://github.com/TeraTermProject/teraterm/issues/371)
   - 安定版リリース用ブランチ
   - 5.4.x 用ブランチは stable_5_4 となる
   - main に入った大きな問題の修正を `cherry-pick -x` する
@@ -21,9 +21,9 @@
 ### プロジェクトからのリリース
 - 最新の Visual Studio でビルドした1つのみ [ttssh2-devel 4757](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-December/004757.html), [4759](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-December/004759.html), [4769](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004769.html), [4770](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004770.html), [4771](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004771.html), [4773](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004773.html), [4776](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-January/004776.html)
 ### リリース種類・リリース間隔
-- 定期リリース [issue371](https://github.com/TeraTermProject/teraterm/issues/371)
-  - 2/8/月の年2回 [issue23 リリース間隔について](https://github.com/TeraTermProject/teraterm/issues/23#issuecomment-1803944516)
-- 安定版リリース [issue371](https://github.com/TeraTermProject/teraterm/issues/371)
+- 定期リリース [issue 371](https://github.com/TeraTermProject/teraterm/issues/371)
+  - 2/8/月の年2回 [issue 23](https://github.com/TeraTermProject/teraterm/issues/23#issuecomment-1803944516)
+- 安定版リリース [issue 371](https://github.com/TeraTermProject/teraterm/issues/371)
   - 直前の定期リリースに対する修正のみを含めたリリース
   - セキュリティホールや大きな不具合が見つかった場合にリリースする
 ### ライブラリ
@@ -79,3 +79,4 @@
   - 動的に確保したメモリはプログラム終了時に自動的に解放されるが、できるだけ使わなくなった時点で解放する [ttssh2-dev 407](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-May/000406.html)
   - 意図的に解放しないようにしているものは、コメントを書いておく [ttssh2-dev 407](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-May/000406.html)
     - プログラムのウィンドウアイコン（ダイアログのアイコンではない）は、終了時に自動的に解放する [ttssh2-dev 455](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-June/000454.html)
+- 変更履歴には issue へのリンクを入れる [issue 472](https://github.com/TeraTermProject/teraterm/issues/472)
