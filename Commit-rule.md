@@ -11,7 +11,7 @@
 
 ~~軽微な修正で、1コミットで完結するような場合はブランチを作らなくてもよい。~~ [main への直接コミットを禁止](https://github.com/TeraTermProject/teraterm/issues/178#issuecomment-2783664343)しました。
 
-cf. https://github.com/TeraTermProject/osdn-download/issues/13
+cf. https://github.com/TeraTermProject/osdn-download/issues/13, https://github.com/TeraTermProject/teraterm/issues/371
 
 ### コンフリクトが起きた場合
 
