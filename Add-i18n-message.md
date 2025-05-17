@@ -1,3 +1,11 @@
+# 言語ファイル
+- ソースツリーでは installer\release\lang_utf8 フォルダにある
+- インストール先
+  - {app}\lang_utf16le フォルダに、utf16le に変換したものがコピーされる
+    - 通常はこちらが使われる
+  - {app}\lang フォルダに、言語ごとのエンコードに変換したものがコピーされる
+    - 古い Windows 用？
+
 # 国際化メッセージの追加
 
 - 言語ファイルを読み込むよう[ソースを変更する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-81e44b61df8625e9e26adb545c9925ffa345772aebd9689bcf99e8d547f54b16R506)
@@ -21,3 +29,16 @@
     - 英語のメッセージ（すでに存在するはず）を target language のメッセージに変更する
     - メッセージの更新日は更新しない
     - 最終翻訳日を更新する
+
+# Add new language
+
+- copy {source tree}\installer\release\lang_utf8\English.lng to {app}\lang_utf16le\Newlang.lng as UTF16LE encoding
+  - English.lng has latest messages. It is updated as needed by the TeraTerm Project.
+- edit Newlang.lng information
+  - language information
+- edit UILanguageFile in TERATERM.INI to specify `lang_utf16le\Newlang.lng`
+- run `Tera Term` and select UI language
+- translate each messages
+- send Newlang.lng to TeraTerm Project
+- check updates of English.lng
+  - update Newlang.lng and sent it to TeraTerm Project
