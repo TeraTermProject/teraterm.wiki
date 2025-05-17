@@ -1,5 +1,13 @@
 # AppVeyor
 
+## AppVeyor のできること
+
+- プロジェクトを設定する
+  - ソースを持ってくる GitHub リポジトリを指定できる
+  - ビルドするブランチを指定できる
+- ビルドする
+- ビルド結果を artifacts に出力する
+
 ## AppVeyor プロジェクトの使い分け
 
 ### [github-snapshot](https://ci.appveyor.com/project/teraterm/github-snapshot)
