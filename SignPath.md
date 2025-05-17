@@ -20,10 +20,11 @@ AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/t
 #### appveyor.yml
 > The build configuration must be stored in the root directory under the name appveyor.yml or .appveyor.yml (no custom name is allowed to be set under Project settings and Custom configuration .yml file name)
 
-とあるが、プロジェクトの `Custom configuration .yml file name` の指定を削除したらまともにビルドできない。ビルドするブランチの root に appveyor.yml を置いても、main の root の appveyor.yml に置いても[失敗する](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/52073690)。git clone する前に必要なファイルだが、git clone の前に取りに行っているわけではなさそう。
+とあるが、プロジェクトの `Custom configuration .yml file name` の指定を削除したらまともにビルドできない。ビルドするブランチの root に appveyor.yml を置いても、main の root の appveyor.yml に置いても[失敗する](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/52073690)。yml は git clone する前に必要なはずだが、git clone の前に取りに行っているわけではなさそう。
 
 アカウント（プロジェクトではない）の Global YAML を設定したら設定が反映されてビルドが始まるが、[失敗する](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/52073704)。
 
 ## GitHub Action との連携
 
-調査中
+GtiHub Action の Artifact は zip される。インストーラ.exe も ポータブル.zip も zip される。
+SignPath が「zipファイルの中のzipファイルの中の実行ファイル」を署名できるかはわからない。
