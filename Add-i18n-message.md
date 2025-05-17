@@ -6,7 +6,7 @@
   - {app}\lang フォルダに、言語ごとのエンコードに変換したものがコピーされる
     - 古い Windows 用？
 
-# 国際化メッセージの追加
+# 国際化するメッセージを追加する
 
 - 言語ファイルを読み込むよう[ソースを変更する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-81e44b61df8625e9e26adb545c9925ffa345772aebd9689bcf99e8d547f54b16R506)
 - ダイアログのメッセージの場合、[リソースにデフォルトのメッセージ（英語）を記述する](https://github.com/TeraTermProject/teraterm/commit/a36bca1d210737e35584e188f971ba4bb2ed812a#diff-432f936c0fd0b30bf1fe8eb610d819c00f863a4c3bc7a81116daf70c53bc33fdR71)
