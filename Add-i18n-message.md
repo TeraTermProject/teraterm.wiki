@@ -34,11 +34,9 @@
 
 - copy `{source tree}\installer\release\lang_utf8\English.lng` to `{app}\lang_utf16le\Newlang.lng` as UTF16LE encoding
   - English.lng has latest messages. It is updated as needed by the TeraTerm Project.
-- edit Newlang.lng information
-  - like `language=Newlang`
-- edit UILanguageFile in TERATERM.INI to specify `lang_utf16le\Newlang.lng`
-- run `Tera Term` and select UI language
+- edit TERATERM.INI like `UILanguageFile=lang_utf16le\Newlang.lng`
 - translate each messages
+  - run `Tera Term` to check
 - send Newlang.lng to TeraTerm Project
 
 After sending the Newlang.lng, please monitor updates to the English.lng file, which we manage.
