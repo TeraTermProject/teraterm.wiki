@@ -40,5 +40,9 @@
 - run `Tera Term` and select UI language
 - translate each messages
 - send Newlang.lng to TeraTerm Project
-- check updates of English.lng
-  - update Newlang.lng and sent it to TeraTerm Project
+
+After sending the Newlang.lng, please monitor updates to the English.lng file, which we manage.
+
+- the TeraTerm Project updates English.lng file as needed
+- when you detect an update, please translate only the differences and send them to me
+- we can then update our source tree, the changes will be included in the next release
