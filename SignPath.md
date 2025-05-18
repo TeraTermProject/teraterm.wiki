@@ -27,4 +27,4 @@ AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/t
 ## GitHub Action との連携
 
 GtiHub Action の Artifact は zip される。インストーラ.exe も ポータブル.zip も zip される。
-SignPath が「zipファイルの中のzipファイルの中の実行ファイル」を署名できるかはわからない。
+SignPath は「zipファイルの中のzipファイルの中の実行ファイル」を署名できないらしい。
