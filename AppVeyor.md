@@ -8,6 +8,27 @@
 - ビルドする
 - ビルドの成果物を AppVeyor のビルドの artifacts に出力する
 
+## AppVeyor と GitHub の連携
+
+- AppVeyor で 種類：GitHub のプロジェクトを作ったときに、GitHub の Organization に "AppVeyor" GitHub App がインストールされた。
+  - SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/SignPath#appveyoryml) を読ませるために必要
+- この状態だと、push するたびに AppVeyor のビルドが走るようになった。
+- 自動的にビルドが走らないように設定を変更したい
+  - GitHub 側で Webhook を無効化
+    - Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Edit
+    - 一番下のほうにある Active を off にして保存
+    - 停止しなかった
+  - GitHub 側で Webhook を削除
+    - Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Delete
+    - 停止しなかった
+  - AppVeyor 側でビルドするブランチを制限
+    - Settings > General > Branches to build を Only branches specified below
+    - 値に nonexist を入力
+    - 停止しなかった
+  - AppVeyor 側でビルドするブランチを制限
+    - Settings > General > Default branch に nonexist を入力
+    - 停止しなかった
+
 ## AppVeyor プロジェクトの使い分け
 
 ### [github-snapshot](https://ci.appveyor.com/project/teraterm/github-snapshot)
