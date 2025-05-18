@@ -15,14 +15,14 @@ SignPath が署名できるもの
 ## AppVeyor
 
 AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)を見ると、artifacts の後の deploy で署名を呼んでいる。
-ポータブル.zip 内の実行ファイルは署名できると思うが、インストーラ.exe に含まれる各実行ファイルは署名できない。
+ポータブル.zip 内の実行ファイルは署名できるが、インストーラ.exe に含まれる各実行ファイルは署名できない。
 
-#### appveyor.yml
+### appveyor.yml
 > The build configuration must be stored in the root directory under the name appveyor.yml or .appveyor.yml (no custom name is allowed to be set under Project settings and Custom configuration .yml file name)
 
-とあるが、プロジェクトの `Custom configuration .yml file name` の指定を削除したらまともにビルドできない。ビルドするブランチの root に appveyor.yml を置いても、main の root の appveyor.yml に置いても[失敗する](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/52073690)。yml は git clone する前に必要なはずだが、git clone の前に取りに行っているわけではなさそう。
+`Custom configuration .yml file name` を指定せず、root に置いた appveyor.yml を使わせるには、AppVeyor プロジェクトの種類を GitHub にする必要がある。Generic Git では appveyor.yml が使われない。
 
-アカウント（プロジェクトではない）の Global YAML を設定したら設定が反映されてビルドが始まるが、[失敗する](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/52073704)。
+"appveyor.yml を root に置く" は、"main（デフォルト）ブランチの root" でなくてよい。ブランチの root に置いても動作する。
 
 ## GitHub Action との連携
 
