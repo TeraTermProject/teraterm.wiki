@@ -18,6 +18,8 @@
 
 ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの。[こう](https://ci.appveyor.com/project/teraterm/github-snapshot/build/artifacts) ではなく [こう](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/48432445)) を issue に書くと、修正チェックをお願いしやすい
 
+- type: Generic Git
+- Git repository: https://github.com/TeraTermProject/teraterm.git
 - slug: snapshot
 - image: Visual Studio 2022
 - Default branch: #2-move_to_github (例)
@@ -29,6 +31,8 @@
 
 mainがビルドできる状態かの確認用
 
+- type: Generic Git
+- Git repository: https://github.com/TeraTermProject/teraterm.git
 - slug: main
 - image: Visual Studio 2022
 - Default branch: main
@@ -38,6 +42,8 @@ mainがビルドできる状態かの確認用
 
 リリース用
 
+- type: Generic Git
+- Git repository: https://github.com/TeraTermProject/teraterm.git
 - slug: release
 - Visual Studio 2022
 - Default branch: v5.0
