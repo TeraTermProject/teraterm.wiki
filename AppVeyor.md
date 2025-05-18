@@ -25,9 +25,14 @@
     - Settings > General > Branches to build を Only branches specified below
     - 値に nonexist を入力
     - 停止しなかった
-  - AppVeyor 側でビルドするブランチを制限
+  - AppVeyor 側でデフォルトブランチに無効なブランチ名を指定
     - Settings > General > Default branch に nonexist を入力
     - 停止しなかった
+    - 手動ビルドではこのブランチ名を使おうとして、存在しないのでエラーになる
+  - GitHub 側で AppVeyor App を Suspend
+    - Organization の Settings > GitHub Apps > AppVeyor > Configure > Suspend
+    - 停止した
+    - AppVeyor の手動ビルドもできなくなった
 
 ## AppVeyor プロジェクトの使い分け
 
