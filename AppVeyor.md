@@ -99,9 +99,18 @@ SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/Sig
 
 "AppVeyor" GitHub App がインストールされていると、push したとき必ず AppVeyor のビルドが走るようになった。
 
-自動的にビルドが走らないように設定を変更したい
-- リソースを消費するため走らせたくない
-- 「github-snapshot」「github-main」「github-release」を使い分けているが、push したブランチがビルドされるので全部同じ artifact ができる
+このような状況になっている
+
+- AppVeyor と GitHub を連携したい
+  - SignPath の Trusted Build System のため、appveyor.yml を使わせたい
+- ブランチを選んだ手動ビルドをしたい
+  - 連携していると、AppVeyor プロジェクトが存在するだけでビルドが始まってしまう
+  - 自動ビルドを切るために GitHub Apps を Suspend すると、手動ビルドのためのソースのフェッチができない
+- push 時の自動ビルドはいらないので、設定を変更したい
+  - リソースを消費するので走らせたくない
+  - 「github-snapshot」「github-main」「github-release」を使い分けているが、push したブランチがビルドされるので全部同じ artifact ができる
+
+自動ビルドを無効化するために試したこと
 
 ### GitHub 側で Webhook を無効化
 - Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Edit
