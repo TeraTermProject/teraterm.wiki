@@ -95,7 +95,7 @@ mainがビルドできる状態かの確認用
 ## AppVeyor と GitHub の連携
 
 AppVeyor で 種類：GitHub のプロジェクトを作ったときに、GitHub の Organization に "AppVeyor" GitHub App がインストールされた。
-SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/SignPath#appveyoryml) を読ませるために必要。
+SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/SignPath#appveyoryml) を読ませるためには、種類：GitHub でなければならない。
 
 "AppVeyor" GitHub App がインストールされていると、push したとき必ず AppVeyor のビルドが走るようになった。
 
