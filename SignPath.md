@@ -18,6 +18,8 @@ AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/t
 ポータブル.zip 内の実行ファイルは署名できるが、インストーラ.exe に含まれる各実行ファイルは署名できない。
 
 ### appveyor.yml
+SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact から、自動的に署名された artifact を作成する（SignPath 側に生成される））には appveyor.yml が必要となる。
+
 > The build configuration must be stored in the root directory under the name appveyor.yml or .appveyor.yml (no custom name is allowed to be set under Project settings and Custom configuration .yml file name)
 
 `Custom configuration .yml file name` を指定せず、root に置いた appveyor.yml を使わせるには、AppVeyor プロジェクトの種類を GitHub にする必要がある。Generic Git では appveyor.yml が使われない。
