@@ -154,7 +154,7 @@ APPVEYOR_REPO_TAG を検知したときだけ進むように[仕込む](https://
 - 何らかの理由で、同じタグで再度ビルドしたい場合は、一度タグを削除してもう一度つける
 
 ### タグがあるかないかで制御する（その2）
-appveyor.yml に skip_non_tags と記述する
+appveyor.yml に `skip_non_tags: true` と記述する
 
 - push での自動ビルドが走らなかった（意図した動作）
 - 手動ビルドではビルドが走った（appveyor.yml の記述の影響を受けなかった）（意図した動作）
