@@ -103,6 +103,7 @@ SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/Sig
 
 - AppVeyor と GitHub を連携したい
   - SignPath の Trusted Build System のため、appveyor.yml を使わせたい
+  - Generic Git だと AppVeyor で文字化けするが、GitHub だと文字化けしない
 - ブランチを選んだ手動ビルドをしたい
   - 連携していると、AppVeyor プロジェクトが存在するだけでビルドが始まってしまう
   - 自動ビルドを切るために GitHub Apps を Suspend すると、手動ビルドのためのソースのフェッチができない
