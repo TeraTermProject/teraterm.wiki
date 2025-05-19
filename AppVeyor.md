@@ -94,30 +94,42 @@ mainがビルドできる状態かの確認用
 
 ## AppVeyor と GitHub の連携
 
-- AppVeyor で 種類：GitHub のプロジェクトを作ったときに、GitHub の Organization に "AppVeyor" GitHub App がインストールされた。
-  - SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/SignPath#appveyoryml) を読ませるために必要
-- この状態だと、push するたびに AppVeyor のビルドが走るようになった。
-- 自動的にビルドが走らないように設定を変更したい
-  - GitHub 側で Webhook を無効化
-    - Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Edit
-    - 一番下のほうにある Active を off にして保存
-    - 停止しなかった
-  - GitHub 側で Webhook を削除
-    - Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Delete
-    - 停止しなかった
-  - AppVeyor 側でビルドするブランチを制限
-    - Settings > General > Branches to build を Only branches specified below
-    - 値に nonexist を入力
-    - 停止しなかった
-  - AppVeyor 側でデフォルトブランチに無効なブランチ名を指定
-    - Settings > General > Default branch に nonexist を入力
-    - 停止しなかった
-    - 手動ビルドではこのブランチ名を使おうとして、存在しないのでエラーになる
-  - GitHub 側で AppVeyor App を Suspend
-    - Organization の Settings > GitHub Apps > AppVeyor > Configure > Suspend
-    - 停止した
-    - AppVeyor の手動ビルドもできなくなった
-  - うまくいく方法（アイデアメモ）
-    - 手動ビルドは使わない
-    - APPVEYOR_REPO_TAG を検知したときだけ進むように仕込む（ないときは正常終了する）
-    - テストは、テスト用のタグを push して行う（タグは後で削除する）
+AppVeyor で 種類：GitHub のプロジェクトを作ったときに、GitHub の Organization に "AppVeyor" GitHub App がインストールされた。
+SignPath に [appveyor.yml](https://github.com/TeraTermProject/teraterm/wiki/SignPath#appveyoryml) を読ませるために必要。
+
+"AppVeyor" GitHub App がインストールされていると、push したとき必ず AppVeyor のビルドが走るようになった。
+
+自動的にビルドが走らないように設定を変更したい
+- リソースを消費するため走らせたくない
+- 「github-snapshot」「github-main」「github-release」を使い分けているが、push したブランチがビルドされるので全部同じ artifact ができる
+
+### GitHub 側で Webhook を無効化
+- Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Edit
+- 一番下のほうにある Active を off にして保存
+- push でのビルドが走った（意図しない動作）
+### GitHub 側で Webhook を削除
+- Organization の Settings > Webhooks > https://ci.appveyor.com/api/github-org/webhook > Delete
+- push でのビルドが走った（意図しない動作）
+### AppVeyor 側でビルドするブランチを制限
+- Settings > General > Branches to build を Only branches specified below
+- 値に "nonexist" を入力
+- push でのビルドが走った（意図しない動作）
+  - push したブランチでビルドが始まった
+### AppVeyor 側でデフォルトブランチに無効なブランチ名を指定
+- Settings > General > Default branch に "nonexist" を入力
+- push でのビルドが走った（意図しない動作）
+  - push したブランチでビルドが始まった
+- 手動ビルドでは "nonexist" ブランチを使おうとして、存在しないのでエラーになった
+### GitHub 側で AppVeyor App を Suspend
+- Organization の Settings > GitHub Apps > AppVeyor > Configure > Suspend
+- push でのビルドが走らなかった（意図した動作）
+- AppVeyor の手動ビルドもできなくなった（意図しない動作）
+### アイデアメモ（試し中）
+- APPVEYOR_REPO_TAG を検知したときだけ進むように[仕込む](https://github.com/TeraTermProject/teraterm/commit/ec7551599edc8c73fb5d06734155e2d227eed94d)（ないときは終了する）
+  - 終了する（意図した動作）
+    - 終了の仕方が異常終了になる。正常終了させるのはむずかしい。（意図しない動作）
+    - exit 0 では異常終了になる。return では異常終了にならないが、「同じステップの次のコマンド」また「次のステップ」が実行される（らしい）
+    - push されたら必ず呼ばれて必ず異常終了する、というのは不自然
+  - 手動ビルドすると、開始されてから同じところで終了する（起動してもビルドせず終了する）
+- テストは、テスト用のタグを push して行う（タグは後で削除する）
+- 何らかの理由で、同じタグで再度ビルドしたい場合は、一度タグを削除してもう一度つける
