@@ -12,10 +12,7 @@ SignPath が署名できるもの
 - zip ファイル内の実行ファイル
 - msi ファイル内の実行ファイルと msi ファイル
 
-## AppVeyor
-
-AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)を見ると、artifacts の後の deploy で署名を呼んでいる。
-ポータブル.zip 内の実行ファイルは署名できるが、インストーラ.exe に含まれる各実行ファイルは署名できない。
+## AppVeyor との連携
 
 ### appveyor.yml
 SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact から、自動的に署名された artifact を作成する（SignPath 側に生成される））には appveyor.yml が必要となる。
@@ -25,6 +22,10 @@ SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact か
 `Custom configuration .yml file name` を指定せず、root に置いた appveyor.yml を使わせるには、AppVeyor プロジェクトの種類を GitHub にする必要がある。Generic Git では appveyor.yml が使われない。
 
 "appveyor.yml を root に置く" は、"main（デフォルト）ブランチの root" でなくてよい。ブランチの root に置いても動作する。
+
+### 署名のタイミング
+AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)を見ると、artifacts の後の deploy で署名を呼んでいる。
+ポータブル.zip 内の実行ファイルは署名できるが、インストーラ.exe に含まれる各実行ファイルは署名できない。
 
 ## GitHub Action との連携
 
