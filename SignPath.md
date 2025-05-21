@@ -25,7 +25,15 @@ SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact か
 
 ### 署名のタイミング
 AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)を見ると、artifacts の後の deploy で署名を呼んでいる。
-ポータブル.zip 内の実行ファイルは署名できるが、インストーラ.exe に含まれる各実行ファイルは署名できない。
+
+- 1回のリクエストで1つの artifact しか署名できない
+- 「実行ファイルを署名 > インストーラを作成 > インストーラを署名」という順にはできない。
+
+そのため
+
+- ポータブル.zip 内の実行ファイルは署名できる
+- インストーラ.exe は署名できる
+- インストーラに含まれる各実行ファイルを署名して、かつインストーラを署名することできない。
 
 ## GitHub Action との連携
 
