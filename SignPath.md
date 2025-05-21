@@ -23,7 +23,7 @@ SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact か
 
 "appveyor.yml を root に置く" は、"main（デフォルト）ブランチの root" でなくてよい。ブランチの root に置いても動作する。
 
-### 署名のタイミング
+### 署名のタイミングと制限
 AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)を見ると、artifacts の後の deploy で署名を呼んでいる。
 
 - 1回のリクエストで1つの artifact しか署名できない
