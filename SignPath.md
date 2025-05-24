@@ -12,6 +12,11 @@ SignPath が署名できるもの
 - zip ファイル内の実行ファイル
 - msi ファイル内の実行ファイルと msi ファイル
 
+署名の種類
+- [Trusted Build System](https://about.signpath.io/documentation/trusted-build-systems/)
+  - 公開されているコミットから、途中に余計な処理をはさまずビルドされたことを検証できる
+- 手動署名
+
 ## AppVeyor との連携
 
 ### appveyor.yml
