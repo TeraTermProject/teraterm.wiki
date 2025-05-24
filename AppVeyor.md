@@ -53,11 +53,13 @@ mainがビルドできる状態かの確認用
 
 
 ## メモ
-* git clone する前に appveyor.yml を読み込ませることができる。
+* git clone する前に yml ファイルを読み込ませることができる
   * `Custom configuration .yml file name` を指定するか、指定しないと "appveyor.yml" が使われる
-  * 指定しなかったとき、type が GitHub だとリポジトリの appveyor.yml を取りにいく。Generic Git だと取りに行かない
-* trunk の Build worker image が Visual Studio 2019 だけど大丈夫？
-  * yml の image は AppVeyor の Setting の "Build worker image" より強い？
+  * 指定しなかったとき、type が GitHub だとリポジトリの appveyor.yml を取りにいく。Generic Git だと取りに行かない。
+* UI でも yml ファイルでも動作を指定できるので、どちらが使用されるか注意が必要
+  * UI の設定で Build worker image が `Visual Studio 2019` でも、yml の `Visual Studio 2022` が使われる
+  * 自動ビルドだと .yml が使われていそう
+  * 手動ビルドだと UI の設定が使われていそう
 
 
 ## 過去の設定
