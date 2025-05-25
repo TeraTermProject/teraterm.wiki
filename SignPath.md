@@ -40,6 +40,30 @@ AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/t
 - インストーラ.exe は署名できる
 - インストーラに含まれる各実行ファイルを署名して、かつインストーラを署名することできない。
 
+### Trusted Build System を使うための設定
+
+[SignPath の説明](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)
+
+- SignPath のプロジェクトに AppVeyor を組み込む
+  - AppVeyor > Account > Security
+    - v1, v2 を有効にする
+  - AppVeyor > My profile > Api keys
+    - "teraterm" アカウントの `Bearer token 文字列` をコピーする
+  - SignPath >  Project > teraterm > Trusted Build Systems > Link > AppVeyor
+    - AppVeyor API key に上記の `Bearer token 文字列` を入力する（"Bearer " は不要）
+    - Artifact path に `installer\Output\teraterm-5.x.x.zip` (そのときのバージョンを指定) を入力する
+- AppVeyor に SignPath API token を設定する
+  - `CI builds` ユーザの API token をコピーする
+    - 生成したときにしか表示されない
+      - 現在の設定値は "プロジェクト管理情報" を参照のこと
+    - 再生成する場合
+      - SignPath > Users and Groups > CI builds > API token
+        - 生成した文字列をコピーする
+      - AppVeyor > Account > Encrypt YAML
+        - `Bearer 生成した文字列` を入力し Encrypt する
+      - "プロジェクト管理情報" を更新する
+  - appveyor.yml の authorization secure に記述する
+
 ## GitHub Action との連携
 
 GtiHub Action の Artifact は zip される。インストーラ.exe も ポータブル.zip も zip される。
