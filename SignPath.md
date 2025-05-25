@@ -28,6 +28,24 @@ teraterm-5.5.0.zip:
   :
 ```
 
+に対応するにはこう書く必要がある
+
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <zip-file>
+    <pe-file-set>
+      <include path="teraterm-5.5.0\ttermpro.exe" />
+      <include path="teraterm-5.5.0\keycode.exe" />
+      <include path="teraterm-5.5.0\ttpmacro.exe" />
+      <for-each>
+        <authenticode-sign />
+      </for-each>
+    </pe-file-set>
+  </zip-file>
+</artifact-configuration>
+```
+
 ### 署名の種類
 - [Trusted Build System](https://about.signpath.io/documentation/trusted-build-systems/)
   - 公開されているコミットから、途中に余計な処理をはさまずビルドされたことを検証できる
