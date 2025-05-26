@@ -76,8 +76,6 @@ AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/t
 
 ### Trusted Build System を使うための設定
 
-[SignPath の説明](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)
-
 - SignPath のプロジェクトに AppVeyor を組み込む
   - AppVeyor > Account > Security
     - v1, v2 を有効にする
@@ -97,6 +95,12 @@ AppVeyor と連携する[サンプル](https://about.signpath.io/documentation/t
         - `Bearer 生成した文字列` を入力し Encrypt する
       - "プロジェクト管理情報" を更新する
   - appveyor.yml の authorization secure に記述する
+
+Trusted build systems では、AppVeyor の artifact が複数ある場合、その中の1ファイルしか署名することができない。<br>
+そのため、署名するファイルのパスを指定する必要がある。
+
+資料: SignPath による[説明](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)
+
 
 ## GitHub Action との連携
 
