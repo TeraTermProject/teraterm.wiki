@@ -9,11 +9,18 @@
   - 5.4.x 用ブランチは stable_5_4 となる
   - main に入った大きな問題の修正を `cherry-pick -x` する
 ### 開発ツール
-- 最新の Visual Studio [ttssh2-devel 4788](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004788.html), [4794](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004794.html)
-  - Visual Studio 2022（2023年10月現在）
-  - リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)
-- 最新の Windows SDK
-  - リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)
+- ~~最新の Visual Studio [ttssh2-devel 4788](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004788.html), [4794](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004794.html)~~
+  - ~~Visual Studio 2022（2023年10月現在）~~
+  - ~~リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)~~
+- ~~最新の Windows SDK~~
+  - ~~リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)~~
+
+リリースには AppVeyor を用いる [ttssh2-dev 665](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000664.html), [ttssh2-dev 670](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000669.html)<br>
+そのため、マイナーバージョンをコントロールできない。
+
+- AppVeyor を用いるため、「その時点で AppVeyor にインストールされているマイナーバージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)
+- AppVeyor を用いるため、「その時点で AppVeyor にインストールされているバージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)
+
 ### 動作環境
 - 最新の Visual Studio がサポートする Windows
   - 2019 であれば Vista-10 になる [ttssh2-devel 4788](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004788.html), [4794](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004794.html), [4795](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004795.html), 
