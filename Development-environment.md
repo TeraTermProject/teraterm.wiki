@@ -85,7 +85,8 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 ※Visual Studio 2015 から、ふたたび MBCS 用 MFC ライブラリが標準でバンドルされるようになった
 
 ### Windows 10 以降のSDK
-- Visual Studio 2022 Community Installer
+
+#### Visual Studio 2022 Community Installer
 
 | Visual Studio Installer       | Apps & features | Install path                                                | WDK_NTDDI_VERSION |
 |-------------------------------|-----------------|-------------------------------------------------------------|-------------------|
@@ -94,7 +95,7 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 | Not displayed, default?       | 10.0.19041.685  | C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0 | NTDDI_WIN10_VB    |
 | Windows 10 SDK (10.0.18362.0) | 10.0.18362.1    | C:\Program Files (x86)\Windows Kits\10\Include\10.0.18362.0 | NTDDI_WIN10_19H1  |
 
-- Visual Studio 2019 Community Installer
+#### Visual Studio 2019 Community Installer
 
 | Visual Studio Installer       | Apps & features | Install path                                                | WDK_NTDDI_VERSION |
 |-------------------------------|-----------------|-------------------------------------------------------------|-------------------|
@@ -104,16 +105,29 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 | Windows 10 SDK (10.0.17134.0) |
 | Windows 10 SDK (10.0.16299.0) |
 
-- [Windows SDK archive](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)
+#### [Windows SDK archive](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)
+##### Windows 11
 
 | The name of archive page                           | Installer / Apps & features  | Install path                                                | WDK_NTDDI_VERSION |
 |----------------------------------------------------|------------------------------|-------------------------------------------------------------|-------------------|
+| Windows SDK for Windows 11 (10.0.26100.3916)       | 10.0.26100.3916？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN10_？    |
+| Windows SDK for Windows 11 (10.0.26100.3323)       | 10.0.26100.3323？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN10_？    |
+| Windows SDK for Windows 11 (10.0.26100.1742)       | 10.0.26100.1742？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN10_？    |
+| Windows SDK for Windows 11 (10.0.22621.5040)       | 10.0.22621.5040？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0？ | NTDDI_WIN10_NI    |
+| Windows SDK for Windows 11 (10.0.22621.2428)       | 10.0.22621.2428？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0？ | NTDDI_WIN10_NI    |
 | Windows SDK for Windows 11 (10.0.22621.1778)       | 10.0.22621.1778              | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0 | NTDDI_WIN10_NI    |
+| Windows SDK for Windows 11 (10.0.22621.755)        | 10.0.22621.755               | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0 | NTDDI_WIN10_NI    |
 | Windows SDK for Windows 11 (10.0.22621.1)          | 10.0.22621.1                 | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0 | NTDDI_WIN10_NI    |
 | Windows SDK for Windows 11 (10.0.22000.194)        | 10.0.22000.194               |
-| Windows 10 SDK version 2104 (10.0.20348.0)         | 10.0.20348.1                 |
-| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 685 | 10.0.19041.685               |
-| Windows 10 SDK, version 1903 (10.0.18362.1)        | 10.0.18362.1                 |
+
+##### Windows 10
+
+| The name of archive page                           | Installer / Apps & features  | Install path                                                | WDK_NTDDI_VERSION |
+|----------------------------------------------------|------------------------------|-------------------------------------------------------------|-------------------|
+| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 5609 | 10.0.20348.1                 | ？ | ？ |
+| Windows 10 SDK version 2104 (10.0.20348.0)         | 10.0.20348.1                 | ？ | ？ |
+| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 685 | 10.0.19041.685               | ？ | ？ |
+| Windows 10 SDK, version 1903 (10.0.18362.1)        | 10.0.18362.1                 | ？ | ？ |
 | Windows 10 SDK, version 1809 (10.0.17763.0) w/ 132 | 10.0.17763.132               | C:\Program Files (x86)\Windows Kits\10\Include\10.0.17763.0 | NTDDI_WIN10_RS5 |
 | Windows 10 SDK, version 1803 (10.0.17134.12)       | 10.0.17134.12                | C:\Program Files (x86)\Windows Kits\10\Include\10.0.17134.0 | NTDDI_WIN10_RS4 |
 | Windows 10 SDK (10.0.16299.91)                     | 10.0.16299.91                | C:\Program Files (x86)\Windows Kits\10\Include\10.0.16299.0 | NTDDI_WIN10_RS3 |
