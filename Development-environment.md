@@ -76,10 +76,10 @@ https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<
 - https://docs.microsoft.com/en-us/visualstudio/releases/2019/compatibility
 - https://docs.microsoft.com/en-us/visualstudio/releases/2022/compatibility
 
-※Tera Term 4 では Windows 95 で動作するバイナリを Visual Studio 2005 で生成するよう工夫している
+※Tera Term 4 では Windows 95 で動作するバイナリを Visual Studio 2005 で生成するよう工夫している<br>
 https://ttssh2.osdn.jp/manual/4/ja/reference/sourcecode.html#compatibility
 
-※Visual Studio 2013 では MBCS 用 MFC ライブラリが標準でバンドルされなくなった
+※Visual Studio 2013 では MBCS 用 MFC ライブラリが標準でバンドルされなくなった<br>
 http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 
 ※Visual Studio 2015 から、ふたたび MBCS 用 MFC ライブラリが標準でバンドルされるようになった
@@ -109,7 +109,7 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 
 - https://developer.microsoft.com/en-us/windows/downloads/windows-SDK
 - https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/
-- https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/index-legacy/
+- https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/index-legacy
 
 ##### Windows 11
 
