@@ -46,7 +46,7 @@ http://cygwin.com/ml/cygwin/2013-02/msg00073.html
 https://www.microsoft.com/ja-jp/dev/support/tools.aspx<br>
 http://www.microsoft.com/ja-jp/download/details.aspx?id=40763<br>
 https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<br>
-特定のマイナーバージョンの Visual Studio Community Edition をインストールする方法 [https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html ttssh2-dev 371]
+特定のマイナーバージョンの Visual Studio Community Edition をインストールする方法 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html)
 
 ### Visual Studio でビルドしたバイナリの動作する環境
 
@@ -76,7 +76,7 @@ https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<
 - https://docs.microsoft.com/en-us/visualstudio/releases/2019/compatibility
 - https://docs.microsoft.com/en-us/visualstudio/releases/2022/compatibility
 
-※Tera Term では Windows 95 で動作するバイナリを Visual Studio 2005 で生成するよう工夫している
+※Tera Term 4 では Windows 95 で動作するバイナリを Visual Studio 2005 で生成するよう工夫している
 https://ttssh2.osdn.jp/manual/4/ja/reference/sourcecode.html#compatibility
 
 ※Visual Studio 2013 では MBCS 用 MFC ライブラリが標準でバンドルされなくなった
@@ -105,14 +105,19 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 | Windows 10 SDK (10.0.17134.0) |
 | Windows 10 SDK (10.0.16299.0) |
 
-#### [Windows SDK archive](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)
+#### Windows SDK
+
+- https://developer.microsoft.com/en-us/windows/downloads/windows-SDK
+- https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/
+- https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/index-legacy/
+
 ##### Windows 11
 
 | The name of archive page                           | Installer / Apps & features  | Install path                                                | WDK_NTDDI_VERSION |
 |----------------------------------------------------|------------------------------|-------------------------------------------------------------|-------------------|
-| Windows SDK for Windows 11 (10.0.26100.3916)       | 10.0.26100.3916？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN10_？    |
-| Windows SDK for Windows 11 (10.0.26100.3323)       | 10.0.26100.3323？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN10_？    |
-| Windows SDK for Windows 11 (10.0.26100.1742)       | 10.0.26100.1742？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN10_？    |
+| Windows SDK for Windows 11 (10.0.26100.3916)       | 10.0.26100.3916？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN11_GE    |
+| Windows SDK for Windows 11 (10.0.26100.3323)       | 10.0.26100.3323？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN11_GE    |
+| Windows SDK for Windows 11 (10.0.26100.1742)       | 10.0.26100.1742？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0？ | NTDDI_WIN11_GE    |
 | Windows SDK for Windows 11 (10.0.22621.5040)       | 10.0.22621.5040？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0？ | NTDDI_WIN10_NI    |
 | Windows SDK for Windows 11 (10.0.22621.2428)       | 10.0.22621.2428？            | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0？ | NTDDI_WIN10_NI    |
 | Windows SDK for Windows 11 (10.0.22621.1778)       | 10.0.22621.1778              | C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0 | NTDDI_WIN10_NI    |
@@ -124,10 +129,10 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 
 | The name of archive page                           | Installer / Apps & features  | Install path                                                | WDK_NTDDI_VERSION |
 |----------------------------------------------------|------------------------------|-------------------------------------------------------------|-------------------|
-| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 5609 | 10.0.20348.1                 | ？ | ？ |
-| Windows 10 SDK version 2104 (10.0.20348.0)         | 10.0.20348.1                 | ？ | ？ |
-| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 685 | 10.0.19041.685               | ？ | ？ |
-| Windows 10 SDK, version 1903 (10.0.18362.1)        | 10.0.18362.1                 | ？ | ？ |
+| Windows 10 SDK version 2104 (10.0.20348.0)         | 10.0.20348.1                 | ？ | NTDDI_WIN10_FE |
+| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 5609 | 10.0.19041.？                | ？ | NTDDI_WIN10_VB |
+| Windows 10 SDK, version 2004 (10.0.19041.0) w/ 685 | 10.0.19041.685               | ？ | NTDDI_WIN10_VB |
+| Windows 10 SDK, version 1903 (10.0.18362.1)        | 10.0.18362.1                 | ？ | NTDDI_WIN10_19H1 |
 | Windows 10 SDK, version 1809 (10.0.17763.0) w/ 132 | 10.0.17763.132               | C:\Program Files (x86)\Windows Kits\10\Include\10.0.17763.0 | NTDDI_WIN10_RS5 |
 | Windows 10 SDK, version 1803 (10.0.17134.12)       | 10.0.17134.12                | C:\Program Files (x86)\Windows Kits\10\Include\10.0.17134.0 | NTDDI_WIN10_RS4 |
 | Windows 10 SDK (10.0.16299.91)                     | 10.0.16299.91                | C:\Program Files (x86)\Windows Kits\10\Include\10.0.16299.0 | NTDDI_WIN10_RS3 |
@@ -145,6 +150,8 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
   https://blogs.msdn.microsoft.com/japan_platform_sdkwindows_sdk_support_team_blog/2011/04/21/windows-sdk/
 - VCバージョン別 各バイナリのバージョン
   http://rayflood.org/mozilla/msvc_version.html
+- https://taktak.jp/2024/11/10/4514/
+- https://github.com/hzqst/Musa.Veil/blob/83348b2e40d508e4d1dd28c5d1bf335c69887761/Veil.h#L198
 - Visual Studio 2019 の細かいバージョンを指定した環境構築のしかた
   [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html)
 
