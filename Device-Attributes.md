@@ -120,9 +120,11 @@ x = not support
 | 45 |       |        |       |       |        |       |        |       |       |       |       | o     | o     |
 | 46 |       |        |       |       |        |       |        |       |       |       |       | o     | o     |
 
+```
 o = ok
 * = missing extension
 x = remove extension
+```
 
 ## reference
 
