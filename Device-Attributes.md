@@ -1,4 +1,4 @@
-このドキュメントは書きかけです。追記/修正などお願いします。
+﻿このドキュメントは書きかけです。追記/修正などお願いします。
 
 This document is a work in progress.
 
@@ -19,60 +19,66 @@ Device Attributes, DA
 
 first parameter
 
-| Ps    | Level             |
-|-------|-------------------|
-| 1     | VT10x             |
-| 4     | VT132             |
-| 6     | VT102             |
-| 7     | VT131             |
-| 61-69 | service class 1-9 |
+| Ps | Level           |
+|----|-----------------|
+| 1  | VT10x           |
+| 4  | VT132           |
+| 6  | VT102           |
+| 7  | VT131           |
+| 61 | service class 1 |
+| 62 | service class 2 |
+| 63 | service class 3 |
+| 64 | service class 4 |
+| 65 | service class 5 |
+|    |                 |
+| 69 | service class 9 |
 
 After 2nd parameters
 
-| Ps | Levels | Extension Name                                | Tera Term Support |
-|----|--------|-----------------------------------------------|-------------------|
-| 1  | 1-4    | 132 Column Display                            | ?                 |
-| 2  | 1-4    | Printer Port                                  | ?                 |
-| 3  | 1-4    | ReGIS Display                                 | x                 |
-| 4  | 1-4    | Sixels Display                                | x                 |
-| 5  | 1-3    | Katakana                                      | o                 |
-| 6  | 2-4    | Selectively Erasable Characters               |                   |
-| 7  | 2-4    | Dynamically Redefinable Character Sets (DRCS) | ?                 |
-| 8  | 2-4    | User Defined Keys (UDKs)                      | o                 |
-| 9  | 1-4    | National Replacement Character Sets (NRCS)    | ?                 |
-| 10 | 1-3    | Kanji                                         | o                 |
-| 11 | 2      | Status Display                                | o                 |
-| 12 | 1-3    | Serbo-Croation (SCS)                          | ?                 |
-| 13 | 1,3    | Block Mode                                    | ?                 |
-| 14 | 2      | 8-bit Interface Architecture                  | o                 |
-| 15 | 2-4    | Technical Character Set                       |                   |
-| 16 | 1-4    | Locator Port                                  |                   |
-| 17 | 2      | Terminal State Interrogation                  |                   |
-| 18 | 2-4    | Windowing                                     |                   |
-| 19 | 2-4    | Multiple Sessions (TD/SMP)                    |                   |
-| 20 | 1-4    | APL                                           |                   |
-| 21 | 2-4    | Horizontal Scrolling                          |                   |
-| 22 | 2-4    | Color Text                                    |                   |
-| 23 | 1-3    | Greek                                         |                   |
-| 24 | 1,3    | Turkish                                       |                   |
-| 25 | 2,3    | Arabic Bilingual Mode 1                       |                   |
-| 26 | 2,3    | Arabic Bilingual Mode 2                       |                   |
-| 27 | 2,3    | Arabic Bilingual Mode 3                       |                   |
-| 28 | 2,3    | Rectangular Editing                           |                   |
-| 29 | 2-4    | Text Locator                                  |                   |
-| 30 | 2,3    | Hanzi                                         |                   |
-| 31 |        |                                               |                   |
-| 32 | 2-4    | Text Macros                                   |                   |
-| 33 | 2,3    | Hangul and Hanja                              |                   |
-| 34 | 2,3    | Icelandic                                     |                   |
-| 35 | 2,3    | Arabic Bilingual with Text Controls           |                   |
-| 36 | 2,3    | Arabic Bilingual with no Text Controls        |                   |
-| 37 | 2,3    | Thai                                          |                   |
-| 38 | 2,3    | Character Outlining                           |                   |
-| 42 |        | ISO Latin-2                                   |                   |
-| 44 |        | PCTerm                                        |                   |
-| 45 |        | Soft key mapping                              |                   |
-| 46 |        | ASCII terminal emulation                      |                   |
+| Ps | Levels | Extension Name                                | Tera Term Support | Remark                |
+|----|--------|-----------------------------------------------|-------------------|-----------------------|
+| 1  | 1-4    | 132 Column Display                            | o                 | DECCOLM               |
+| 2  | 1-4    | Printer Port                                  | o                 |                       |
+| 3  | 1-4    | ReGIS Display                                 | x                 |                       |
+| 4  | 1-4    | Sixels Display                                | x                 |                       |
+| 5  | 1-3    | Katakana                                      | o                 |                       |
+| 6  | 2-4    | Selectively Erasable Characters               | o                 | DECSEL/DECSED/DECSERA |
+| 7  | 2-4    | Dynamically Redefinable Character Sets (DRCS) | x                 |                       |
+| 8  | 2-4    | User Defined Keys (UDKs)                      | o                 |                       |
+| 9  | 1-4    | National Replacement Character Sets (NRCS)    | x                 |                       |
+| 10 | 1-3    | Kanji                                         | o                 |                       |
+| 11 | 2      | Status Display                                | o                 |                       |
+| 12 | 1-3    | Serbo-Croation (SCS)                          | ?                 |                       |
+| 13 | 1,3    | Block Mode                                    | ?                 |                       |
+| 14 | 2      | 8-bit Interface Architecture                  | o                 |                       |
+| 15 | 2-4    | DEC Technical Character Set                   |                   |                       |
+| 16 | 1-4    | Locator Port                                  | o                 | DEC Locator Mode      |
+| 17 | 2      | Terminal State Interrogation                  |                   |                       |
+| 18 | 2-4    | Windowing                                     |                   |                       |
+| 19 | 2-4    | Multiple Sessions (TD/SMP)                    |                   |                       |
+| 20 | 1-4    | APL                                           |                   |                       |
+| 21 | 2-4    | Horizontal Scrolling                          |                   |                       |
+| 22 | 2-4    | Color Text                                    | o                 |                       |
+| 23 | 1-3    | Greek                                         |                   |                       |
+| 24 | 1,3    | Turkish                                       |                   |                       |
+| 25 | 2,3    | Arabic Bilingual Mode 1                       |                   |                       |
+| 26 | 2,3    | Arabic Bilingual Mode 2                       |                   |                       |
+| 27 | 2,3    | Arabic Bilingual Mode 3                       |                   |                       |
+| 28 | 2,3    | Rectangular Editing                           |                   |                       |
+| 29 | 2-4    | Text Locator                                  |                   |                       |
+| 30 | 2,3    | Hanzi                                         |                   |                       |
+| 31 |        |                                               |                   |                       |
+| 32 | 2-4    | Text Macros                                   |                   |                       |
+| 33 | 2,3    | Hangul and Hanja                              |                   |                       |
+| 34 | 2,3    | Icelandic                                     |                   |                       |
+| 35 | 2,3    | Arabic Bilingual with Text Controls           |                   |                       |
+| 36 | 2,3    | Arabic Bilingual with no Text Controls        |                   |                       |
+| 37 | 2,3    | Thai                                          |                   |                       |
+| 38 | 2,3    | Character Outlining                           |                   |                       |
+| 42 |        | ISO Latin-2                                   |                   |                       |
+| 44 |        | PCTerm                                        |                   |                       |
+| 45 |        | Soft key mapping                              |                   |                       |
+| 46 |        | ASCII terminal emulation                      |                   |                       |
 
 ```
 Tera Term Support
@@ -129,17 +135,24 @@ x = remove extension
 ## reference
 
 - VT100 User Guide
-  - DA – Device Attributes
   - https://vt100.net/docs/vt100-ug/chapter3.html#DA
+    - DA – Device Attributes
 - VT220 Programmer Reference Manual
-  - 4.17.1 Device Attributes (DA)
   - https://vt100.net/docs/vt220-rm/chapter4.html#S4.17.1
-- VT520/VT525 Programmer Information
-  - DA1—Primary Device Attributes
-  - page 5-10 , 164/610
-  - https://bitsavers.org/pdf/dec/terminal/vt5xx/EK-VT520-RM_VT520_VT525_Programmer_Information_Jul94.pdf
+    - 4.17.1 Device Attributes (DA)
+- VT420 Programmer Reference Manual
+  - https://manx-docs.org/details.php/1,2999
+  - https://manx-docs.org/collections/mds-199909/cd3/term/vt420rm2.pdf
+    - Device Attributes (DA)
+      - page 228 , 250/378
+- VT520/VT525 Video Terminal Programmer Information
+  - https://vt100.net/manx/part/dec/ek-vt520-rm/
+    - Device Attributes
+      - page 4-35 , 143/610
+    - DA1—Primary Device Attributes
+      - page 5-10 , 164/610
 - DEC STD 070 Video Systems Reference Manual
-  - DEVICE ATTRIBUTES (Primary)
-  - page 04-17 , 221/1252
   - https://archive.org/embed/bitsavers_decstandar0VideoSystemsReferenceManualDec91_74264381
   - https://vt100.net/manx/details/1,10422
+    - DEVICE ATTRIBUTES (Primary)
+      - page 04-17 , 221/1252
