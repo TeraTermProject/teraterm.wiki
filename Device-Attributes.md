@@ -33,7 +33,20 @@ first parameter
 |    |                 |
 | 69 | service class 9 |
 
-After 2nd parameters
+After 2nd parameters (first parameter = 1-7)
+
+| Ps | Option Present              | Tera Term Support |
+|----|-----------------------------|-------------------|
+| 0  | No options                  |                   |
+| 1  | Processor option (STP)      |                   |
+| 2  | Advanced video option (AVO) |                   |
+| 3  | AVO and STP                 |                   |
+| 4  | Graphics option (GPO)       |                   |
+| 5  | GPO and STP                 |                   |
+| 6  | GPO and AVO                 |                   |
+| 7  | GPO, STP and AVO            |                   |
+
+After 2nd parameters (first parameter = 61-69)
 
 | Ps | Levels | Extension Name                                | Tera Term Support | Remark                |
 |----|--------|-----------------------------------------------|-------------------|-----------------------|
@@ -88,32 +101,44 @@ x = not support
   = ?
 ```
 
+first parameter
+
 | Ps | VT100 | VT100J | VT101 | VT102 | VT102J | VT220 | VT220J | VT282 | VT320 | VT382 | VT420 | VT520 | VT525 |
 |----|-------|--------|-------|-------|--------|-------|--------|-------|-------|-------|-------|-------|-------|
-| 60 |       |        |       |       |        | o     |        |       |       |       |       |       |       |
+| 1  | o     |        | o     |       |        |       |        |       |       |       |       |       |       |
+| 4  |       |        |       |       |        |       |        |       |       |       |       |       |       |
+| 5  |       | o      |       |       |        |       |        |       |       |       |       |       |       |
+| 6  |       |        |       | o     |        |       |        |       |       |       |       |       |       |
+| 7  |       |        |       |       |        |       |        |       |       |       |       |       |       |
+| 15 |       |        |       |       | o      |       |        |       |       |       |       |       |       |
+| 60 |       |        |       |       |        | x     |        |       |       |       |       |       |       |
 | 61 |       |        |       |       |        |       |        |       |       |       |       |       |       |
-| 62 |       |        |       |       |        |       | o      | o     |       |       |       |       |       |
+| 62 |       |        |       |       |        | *     | o      | o     |       |       |       |       |       |
 | 63 |       |        |       |       |        |       |        |       | o     | o     |       |       |       |
 | 64 |       |        |       |       |        |       |        |       |       |       | o     |       |       |
 | 65 |       |        |       |       |        |       |        |       |       |       |       | o     | o     |
+
+After 2nd parameters
+
+| Ps | VT100 | VT100J | VT101 | VT102 | VT102J | VT220 | VT220J | VT282 | VT320 | VT382 | VT420 | VT520 | VT525 |
 | 0  |       |        | o     |       |        |       |        |       |       |       |       |       |       |
-| 1  | o     |        | o     |       |        | o     | o      | o     | o     | o     | o     | o     | o     |
-| 2  | o     | o      |       |       |        | o     | o      | o     | o     | o     | o     | o     | o     |
+| 1  |       |        |       |       |        | o     | o      | o     | o     | o     | o     | o     | o     |
+| 2  | o     |        |       |       |        | o     | o      | o     | o     | o     | o     | o     | o     |
 | 3  |       |        |       |       |        |       |        |       |       |       |       |       |       |
 | 4  |       |        |       |       |        |       |        | o     |       | o     |       |       |       |
 | 5  |       | o      |       |       |        |       | o      | o     |       | o     |       |       |       |
-| 6  |       |        |       | o     |        | o     | o      | o     | o     | o     | *     |       |       |
+| 6  |       |        |       |       |        | o     | o      | o     | o     | o     | *     |       |       |
 | 7  |       |        |       |       |        | *     | o      | o     | o     | o     | o     | o     | o     |
 | 8  |       |        |       |       |        | o     | o      | o     | o     | o     | o     | o     | *     |
 | 9  |       |        |       |       |        | o     |        |       | *     |       | o     | o     | o     |
 | 10 |       |        |       |       |        |       |        | o     |       | o     |       |       |       |
-| 11 |       |        |       |       |        |       |        | o     |       |       |       |       |       |
+| 11 |       |        |       |       |        |       |        | o     | -     | -     | -     | -     | -     |
 | 12 |       |        |       |       |        |       |        |       |       |       |       | o     | o     |
 | 13 |       |        |       |       |        |       |        |       |       |       |       |       |       |
-| 14 |       |        |       |       |        |       |        |       |       |       |       |       |       |
+| 14 |       |        |       |       |        |       |        |       | -     | -     | -     | -     | -     |
 | 15 |       |        |       |       | o      | x     |        |       |       | o     | o     |       |       |
 | 16 |       |        |       |       |        |       |        |       |       |       |       |       |       |
-| 17 |       |        |       |       |        |       |        |       |       |       |       |       |       |
+| 17 |       |        |       |       |        |       |        |       | -     | -     | -     | -     | -     |
 | 18 |       |        |       |       |        |       |        |       |       |       | o     | o     | o     |
 | 19 |       |        |       |       |        |       |        |       |       |       | *     | o     | o     |
 | 20 |       |        |       |       |        |       |        |       |       |       |       |       |       |
@@ -127,7 +152,8 @@ x = not support
 | 46 |       |        |       |       |        |       |        |       |       |       |       | o     | o     |
 
 ```
-o = ok
+o = support
+- = Implicit Extensions
 * = missing extension
 x = remove extension
 ```
