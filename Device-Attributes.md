@@ -64,11 +64,11 @@ After 2nd parameters (first parameter = 61-69)
 | 12 | 1-3    | Serbo-Croation (SCS)                          | ?                 |                       |
 | 13 | 1,3    | Block Mode                                    | ?                 |                       |
 | 14 | 2      | 8-bit Interface Architecture                  | o                 |                       |
-| 15 | 2-4    | DEC Technical Character Set                   |                   |                       |
+| 15 | 2-4    | DEC Technical Character Set (TCS)             | x                 |                       |
 | 16 | 1-4    | Locator Port                                  | o                 | DEC Locator Mode      |
-| 17 | 2      | Terminal State Interrogation                  |                   |                       |
+| 17 | 2      | Terminal State Interrogation (TSI)            | x                 | DECRQPSR/DECRSPS      |
 | 18 | 2-4    | Windowing                                     |                   |                       |
-| 19 | 2-4    | Multiple Sessions (TD/SMP)                    |                   |                       |
+| 19 | 2-4    | Multiple Sessions (TD/SMP)                    | x                 |                       |
 | 20 | 1-4    | APL                                           |                   |                       |
 | 21 | 2-4    | Horizontal Scrolling                          |                   |                       |
 | 22 | 2-4    | Color Text                                    | o                 |                       |
