@@ -14,7 +14,7 @@
 
 #### Artifact Configuration
 Artifact Configurationは、どのように署名するかの指定である。cf. [公式ドキュメント: Artifact Configuration](https://about.signpath.io/documentation/artifact-configuration/)<br>
-Tera Term の zip ファイルはこのような構成になっているので、zip ファイル内のフォルダ名がリリースごとに異なる。そのため毎回 Artifact Configuration を変更する必要がある。
+Tera Term の zip ファイルはこのような構成になっているので、zip ファイル内のフォルダ名がリリースごとに異なる。
 
 ```
 teraterm-5.5.0.zip:
@@ -28,16 +28,16 @@ teraterm-5.5.0.zip:
   :
 ```
 
-に対応するにはこう書く必要がある
+そのため、署名用に毎回構造が変わらない zip ファイルを作成して署名している。
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
   <zip-file>
     <pe-file-set>
-      <include path="teraterm-5.5.0\ttermpro.exe" />
-      <include path="teraterm-5.5.0\keycode.exe" />
-      <include path="teraterm-5.5.0\ttpmacro.exe" />
+      <include path="teraterm\ttermpro.exe" />
+      <include path="teraterm\keycode.exe" />
+      <include path="teraterm\ttpmacro.exe" />
       <for-each>
         <authenticode-sign />
       </for-each>
@@ -53,8 +53,10 @@ teraterm-5.5.0.zip:
 
 ## AppVeyor との連携
 
+GitHub Actions を使うことにしたので、AppVeyor は使用しないことにした。資料としてのみ残す
+
 ### appveyor.yml
-SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact から、自動的に署名された artifact を作成する（SignPath 側に生成される））には appveyor.yml が必要となる。
+SignPath の Trusted Build System を使う（AppVeyor ビルドの artifact から、自動的に署名された artifact を作成する（SignPath 側に生成される））には /appveyor.yml が必要となる。
 
 > The build configuration must be stored in the root directory under the name appveyor.yml or .appveyor.yml (no custom name is allowed to be set under Project settings and Custom configuration .yml file name)
 
@@ -100,9 +102,3 @@ Trusted build systems では、AppVeyor の artifact が複数ある場合、そ
 そのため、署名するファイルのパスを指定する必要がある。
 
 資料: SignPath による[説明](https://about.signpath.io/documentation/trusted-build-systems/appveyor#setup)
-
-
-## GitHub Action との連携
-
-GtiHub Action の Artifact は zip される。インストーラ.exe も ポータブル.zip も zip される。
-SignPath は「zipファイルの中のzipファイルの中の実行ファイル」を署名できないらしい。
