@@ -29,13 +29,6 @@
   * image: Visual Studio 2022
   * Default branch: main
   * yml: ci_scripts/appveyor_vs2022_bat.yml
-* project [release](https://ci.appveyor.com/project/teraterm/release)
-  * リリース用
-  * type: GitHub
-  * Git repository: https://github.com/TeraTermProject/teraterm.git
-  * image: Visual Studio 2022
-  * Default branch: (例 v5.0)
-  * yml: ci_scripts/appveyor_release_bat.yml
 
 
 ## メモ
