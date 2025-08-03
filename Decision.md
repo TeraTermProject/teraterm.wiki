@@ -15,11 +15,18 @@
 - ~~最新の Windows SDK~~
   - ~~リリース時にプロジェクト内でバージョンを共有する [ttssh2-devel 4675](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004675.html), [4683](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004683.html), [4691](https://lists.osdn.me/mailman/private/ttssh2-devel/2020-August/004691.html)~~
 
-リリースには AppVeyor を用いる [ttssh2-dev 665](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000664.html), [ttssh2-dev 670](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000669.html)<br>
+~~リリースには AppVeyor を用いる [ttssh2-dev 665](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000664.html), [ttssh2-dev 670](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000669.html)~~<br>
+~~そのため、マイナーバージョンをコントロールできない。~~
+
+- ~~AppVeyor を用いるため、「その時点で AppVeyor にインストールされている Visual Studio マイナーバージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)~~
+- ~~AppVeyor を用いるため、「その時点で AppVeyor にインストールされている SDK バージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)~~
+
+リリースには GitHub Actions 用いる (issue [#504](https://github.com/TeraTermProject/teraterm/issues/504#issuecomment-3110639334)))<br>
 そのため、マイナーバージョンをコントロールできない。
 
-- AppVeyor を用いるため、「その時点で AppVeyor にインストールされているマイナーバージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)
-- AppVeyor を用いるため、「その時点で AppVeyor にインストールされているバージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)
+- GitHub Actions を用いるため、「その時点の GitHub Actions Runner Image の Visual Studio マイナーバージョン」となる。
+- GitHub Actions を用いるため、「その時点の GitHub Actions Runner Image の SDK マイナーバージョン」となる。
+- cf. https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md
 
 ### 動作環境
 - 最新の Visual Studio がサポートする Windows
@@ -45,6 +52,8 @@
 - Inno Setup Unicode 版の最新 [ttssh2-devel 4794](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004794.html)
 ### Cygterm+ ビルド環境
 - Cygwin 最新
+### コード署名
+- SignPath.io (issue [#316](https://github.com/TeraTermProject/teraterm/issues/316#issuecomment-3110579329))
 ### 備考
 - 「最新」を使うことになっているもので、最新にしたことで不具合が出た場合には協議する
 - その他の開発ツール・動作環境以外のOSで動作させるためのコミットを禁止しない [ttssh2-devel 4788](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004788.html)
