@@ -10,46 +10,32 @@
 
 ## AppVeyor プロジェクトの使い分け
 
-### [github-snapshot](https://ci.appveyor.com/project/teraterm/github-snapshot)
+"Default branch" と "Custom configuration .yml file name" に、そのときリリースしたいタグを指定してビルドする<br>
+タグ名に # を使っている場合は、yml を指定する URL では %23 にしないといけないので注意すること
 
-ブランチのsnapshot作成用
-
-"Default branch" と "Custom configuration .yml file name" を、チェックしたいブランチ名に変えてビルドする
-
-ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの。[こう](https://ci.appveyor.com/project/teraterm/github-snapshot/build/artifacts) ではなく [こう](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/48432445)) を issue に書くと、修正チェックをお願いしやすい
-
-- type: Generic Git
-- Git repository: https://github.com/TeraTermProject/teraterm.git
-- slug: snapshot
-- image: Visual Studio 2022
-- Default branch: #2-move_to_github (例)
-- yml: ci_scripts/appveyor_vs2022_bat.yml
-
-タグ名に `#` を使っている場合は、yml の URL では `%23` にしないといけないので注意すること
-
-### [github-main](https://ci.appveyor.com/project/teraterm/github-main)
-
-mainがビルドできる状態かの確認用
-
-- type: Generic Git
-- Git repository: https://github.com/TeraTermProject/teraterm.git
-- slug: main
-- image: Visual Studio 2022
-- Default branch: main
-- yml: ci_scripts/appveyor_vs2022_bat.yml
-
-### [github-release](https://ci.appveyor.com/project/teraterm/github-release)
-
-リリース用
-
-- type: Generic Git
-- Git repository: https://github.com/TeraTermProject/teraterm.git
-- slug: release
-- Visual Studio 2022
-- Default branch: v5.0
-- yml: ci_scripts/appveyor_release_bat.yml
-
-"Default branch" と "Custom configuration .yml file name" に、そのときリリースしたいタグを指定してビルドする
+* project [snapshot](https://ci.appveyor.com/project/teraterm/snapshot)
+  * ブランチのsnapshot作成用
+    * "Default branch" と "Custom configuration .yml file name" を、チェックしたいブランチ名に変えてビルドする
+    * ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの。[こう](https://ci.appveyor.com/project/teraterm/github-snapshot/build/artifacts) ではなく [こう](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/48432445)) を issue に書くと、修正チェックをお願いしやすい
+  * type: GitHub
+  * Git repository: https://github.com/TeraTermProject/teraterm.git
+  * image: Visual Studio 2022
+  * Default branch: ビルドしたいブランチを随時制定する (例 #2-move_to_github)
+  * yml: ci_scripts/appveyor_vs2022_bat.yml
+* project [main](https://ci.appveyor.com/project/teraterm/main)
+  * mainがビルドできる状態かの確認用
+  * type: GitHub
+  * Git repository: https://github.com/TeraTermProject/teraterm.git
+  * image: Visual Studio 2022
+  * Default branch: main
+  * yml: ci_scripts/appveyor_vs2022_bat.yml
+* project [release](https://ci.appveyor.com/project/teraterm/release)
+  * リリース用
+  * type: GitHub
+  * Git repository: https://github.com/TeraTermProject/teraterm.git
+  * image: Visual Studio 2022
+  * Default branch: (例 v5.0)
+  * yml: ci_scripts/appveyor_release_bat.yml
 
 
 ## メモ
@@ -63,6 +49,34 @@ mainがビルドできる状態かの確認用
 
 
 ## 過去の設定
+
+### 2025/06/10 の設定値
+
+残してはある。Genric Gitだとコミットメッセージが文字化けする。
+
+* project [github-snapshot](https://ci.appveyor.com/project/teraterm/github-snapshot)
+  * ブランチのsnapshot作成用
+    * "Default branch" と "Custom configuration .yml file name" を、チェックしたいブランチ名に変えてビルドする
+    * ブランチを切って修正をし、ビルドした artifacts の URL (ビルド番号のあるもの。[こう](https://ci.appveyor.com/project/teraterm/github-snapshot/build/artifacts) ではなく [こう](https://ci.appveyor.com/project/teraterm/github-snapshot/builds/48432445)) を issue に書くと、修正チェックをお願いしやすい
+  * type: Generic Git
+  * Git repository: https://github.com/TeraTermProject/teraterm.git
+  * image: Visual Studio 2022
+  * Default branch: ビルドしたいブランチを随時制定する (例 #2-move_to_github)
+  * yml: ci_scripts/appveyor_vs2022_bat.yml
+* project [github-main](https://ci.appveyor.com/project/teraterm/github-main)
+  * mainがビルドできる状態かの確認用
+  * type: Generic Git
+  * Git repository: https://github.com/TeraTermProject/teraterm.git
+  * image: Visual Studio 2022
+  * Default branch: main
+  * yml: ci_scripts/appveyor_vs2022_bat.yml
+* project [github-release](https://ci.appveyor.com/project/teraterm/github-release)
+  * リリース用
+  * type: Generic Git
+  * Git repository: https://github.com/TeraTermProject/teraterm.git
+  * image: Visual Studio 2022
+  * Default branch: (例 v5.0)
+  * yml: ci_scripts/appveyor_release_bat.yml
 
 ### 2023/08/15 の設定値
 
