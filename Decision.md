@@ -21,7 +21,7 @@
 - ~~AppVeyor を用いるため、「その時点で AppVeyor にインストールされている Visual Studio マイナーバージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)~~
 - ~~AppVeyor を用いるため、「その時点で AppVeyor にインストールされている SDK バージョン」となる。 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html), [373](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000372.html), [ttssh2-dev 375](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000374.html), [377](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000376.html), [ttssh2-dev 666](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000665.html)~~
 
-リリースには GitHub Actions 用いる (issue [#504](https://github.com/TeraTermProject/teraterm/issues/504#issuecomment-3110639334)))<br>
+リリースには GitHub Actions 用いる (issue [#504](https://github.com/TeraTermProject/teraterm/issues/504#issuecomment-3110639334))<br>
 そのため、マイナーバージョンをコントロールできない。
 
 - GitHub Actions を用いるため、「その時点の GitHub Actions Runner Image の Visual Studio マイナーバージョン」となる。
