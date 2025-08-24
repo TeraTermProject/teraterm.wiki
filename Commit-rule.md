@@ -31,7 +31,14 @@ WebEditor で解決すると、Shift_JIS のファイルが UTF-8 に変換さ�
   - 修正（upstream/main のマージ）をお願いする
 - さらに修正が必要/修正しなければならない・ファイルが足りない（ドキュメント/変更履歴）状態で PR されてしまう
   - 修正をお願いする
-  - fork **先** のリポジトリを私の作業コピーの remote に追加して fetch し、自分のブランチに cherry-pick して、さらに修正して、自分の remote（TeraTermProjet/teraterm）に push する？
+  - PR を修正してマージする
+    - TeraTermProjet/teraterm に `PR受け入れ用ブランチ` を作成する
+    - PR の base ブランチを main から `PR受け入れ用ブランチ` に変更する
+    - PR をマージする
+    - `PR受け入れ用ブランチ` を修正する
+    - `PR受け入れ用ブランチ` をマージする PR を作成する
+    - `PR受け入れ用ブランチ` をマージする PR をマージする
+    - 例: [PR #781](https://github.com/TeraTermProject/teraterm/pull/781), [PR #782](https://github.com/TeraTermProject/teraterm/pull/782)
 
 ### その他
 - Require approvals は使わない
