@@ -36,8 +36,8 @@ WebEditor で解決すると、Shift_JIS のファイルが UTF-8 に変換さ�
     - PR の base ブランチを main から `PR受け入れ用ブランチ` に変更する
     - PR をマージする
     - `PR受け入れ用ブランチ` を修正する
-    - `PR受け入れ用ブランチ` をマージする PR を作成する
-    - `PR受け入れ用ブランチ` をマージする PR をマージする
+    - `PR受け入れ用ブランチをマージする PR` を作成する
+    - `PR受け入れ用ブランチをマージする PR` をマージする
     - 例: [PR #781](https://github.com/TeraTermProject/teraterm/pull/781), [PR #782](https://github.com/TeraTermProject/teraterm/pull/782)
 
 ### その他
