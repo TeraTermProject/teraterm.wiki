@@ -8,6 +8,7 @@
   - 安定版リリース用ブランチ
   - 5.4.x 用ブランチは stable_5_4 となる
   - main に入った大きな問題の修正を `cherry-pick -x` する
+    - cf. [osdn-download/issue #13](https://github.com/TeraTermProject/osdn-download/issues/13), [issue #371](https://github.com/TeraTermProject/teraterm/issues/371#issuecomment-2436511264)
 ### 開発ツール
 - ~~最新の Visual Studio [ttssh2-devel 4788](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004788.html), [4794](https://lists.osdn.me/mailman/private/ttssh2-devel/2021-February/004794.html)~~
   - ~~Visual Studio 2022（2023年10月現在）~~
