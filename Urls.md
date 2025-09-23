@@ -7,5 +7,5 @@
 | Bug Tracking System | https://github.com/TeraTermProject/teraterm/issues   |
 | Wiki                | https://github.com/TeraTermProject/teraterm/wiki     |
 | Twitter             | https://twitter.com/Tera_Term                        |
-| users ML            | https://lists.osdn.me/mailman/listinfo/ttssh2-users  |
-| dev ML              | https://lists.osdn.me/mailman/listinfo/ttssh2-dev    |
+| Tera Term ML        | https://groups.io/g/TeraTerm                         |
+| Security Contact    | https://groups.io/g/TeraTerm-contact                 |
