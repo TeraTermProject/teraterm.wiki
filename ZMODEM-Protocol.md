@@ -2,7 +2,7 @@ WIP
 
 ## Simple Sequence
 
-1 file only simple transmit.
+Only 1 file simple transmit.
 
 ```mermaid
 sequenceDiagram
