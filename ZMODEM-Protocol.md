@@ -12,6 +12,10 @@ participant s as Sender
 participant r as Receiver
 s->>r: ZRQINIT
 r->>s: ZRINIT
+opt option
+s->>r: ZSINIT
+r->>s: ZACK
+end
 s->>r: ZFILE
 loop repeat
 r->>s: ZRPOS
@@ -26,19 +30,19 @@ s->>r: "OO" (0x4f 0x4f)
 
 ## Frames
 
-Frame = Header
- or
-Frame = Header + data subpacket
+2 types
+- Frame = Header
+- Frame = Header + Data Subpackets
 
 ### HEX/Binary Header
 
 - The beginning of frame is the header
 - There are two types of headers + HEX
-  - HEX Header
   - 16 Bit CRC Binary Header
-  - 32 Bit CRC Binary Header (send not impliment)
-- フレームの種類によってどちらを使うか決まっている場合がある?
-  - Tera Term は Hex,Binary, どれでも受信ok(多分)
+  - 32 Bit CRC Binary Header (Tera Term:send not impliment)
+  - HEX Header
+- Use either HEX header or Binary header depending on the situation or frame type.
+  - Considering communication channels that are not 8-bit clean, ZRQINIT and ZRINIT must use Hex Header.
 
 #### 16 Bit CRC Binary Header
 
@@ -62,6 +66,9 @@ Frame = Header + data subpacket
 
 #### HEX Header
 
+- Hex Header is usable on communication channels that are not 8-bit clean.
+- When receiving Hex Header, ignore MSB(0x80)
+
 | offset | length | means               | remark           |
 |--------|--------|---------------------|------------------|
 | 0      | 1      | ZPAD (0x2A, "\*")   |                  |
@@ -81,35 +88,91 @@ Frame = Header + data subpacket
 | ?      | 1      | XON (0x11)          |                  |
 
 - convert binary -> "01234567890abcdef" (upper case hex are not allowed)
-- add CR(0x0D), LF(0x0A)
+- add CR/LF (one or two characters)
+  - LF(0x0A)
+  - CR(0x0D) LF(0x0A)
+  - CR(0x0D) LF\|0x80(0x8A)
+    - defact standard, MSB is ignored
+  - CR/LF aids debugging from printouts
 - add XON(0x11)
+  - expect frame type is ZFIN or ZACK.
+  - XON for releases from spurious XOFF flow control characters
 
-### ZRQINIT(0x00)
+### Data Subpackets
+
+#### Binary Data Subpackets
+
+- length is 0...1024 bytes
+- convert ZDLE(0x18)
+  - ZDLE(0x18) -> ZDLE(0x18) ZDLEE(0x58)
+
+#### ASCII Encoded Data Subpacket
+
+- ASCII Encoded Data Subpacket is used in 7 bit environment.
+- ASCII Encoded Data Subpacket follows Hex Header.
+
+### Link Escape Encoding
+
+To avoid sending control codes in communication channel, convert the control codes.
+
+send
+
+- When sending following data
+  - ZDLE(0x18)
+  - DLE(0x10) or 0x90(DLE|0x80)
+  - XON(0x11) or 0x91(XON|0x80)
+  - XOFF(0x13) or 0x93(XOFF|0x80)
+  - '@'(0x40) or 0xc0('@'|0x80)
+  - CR(0x0d) or 0x8d(CR|0x80)
+  - ((data & 0x60) == 0) && (ESCCTL == 1)
+    - ESCCTL is in ZSINIT frame
+- send ZDLE and data inverted bit 6
+  - send ZDLE(0x18) and (data ^ 0x40)
+  - ZDLEE(0x58) = ZDLE ^ 0x40
+    - ZDLE -> ZDEL ZDLEE
+
+receive
+
+- ignore
+  - XON(0x11) or 0x91(XON|0x80)
+  - XOFF(0x13) or 0x93(XOFF|0x80)
+- receive ZDEL data
+  - data ^ 0x40
+
+### frame
+
+- Frame descriptions are written in 32 Bit CRC Binary Header.
+- In some cases, frames may use a HEX header.
+
+#### ZRQINIT(0x00)
 
 HEX Header
 
-| offset | length | means                | remark        |
-|--------|--------|----------------------|---------------|
-| 0      | 1      | ZPAD (0x2A, "\*")    |               |
-| 1      | 1      | ZPAD (0x2A ,"\*")    |               |
-| 2      | 1      | ZDLE (0x18)          |               |
-| 3      | 1      | ZHEX (0x42, "B")     | Hex Header    |
-| 4      | 2      | ZRQINIT (0x00, "00") |               |
-| 6      | 2      | ZF3(0x00, "00")      |               |
-| 8      | 2      | ZF2(0x00, "00")      |               |
-| 10     | 2      | ZF1(0x00, "00")      |               |
-| 12     | 2      | ZF0(0x00, "00")      |               |
-| 14     | 4      | 16bit CRC            | 4char = 16bit |
-|--------|--------|----------------------|---------------|
-| 18     | 1      | CR (0x0D)            | [#889][#889]  |
-| 19     | 1      | LF\|0x80 (0x8A)      |               |
-| 20     | 1      | XON (0x11)           |               |
+| offset | length | means                | remark             |
+|--------|--------|----------------------|--------------------|
+| 0      | 1      | ZPAD (0x2A, "\*")    |                    |
+| 1      | 1      | ZPAD (0x2A ,"\*")    |                    |
+| 2      | 1      | ZDLE (0x18)          |                    |
+| 3      | 1      | ZHEX (0x42, "B")     | Hex Header         |
+| 4      | 2      | ZRQINIT (0x00, "00") |                    |
+| 6      | 2      | ZF3(0x00, "00")      |                    |
+| 8      | 2      | ZF2(0x00, "00")      |                    |
+| 10     | 2      | ZF1(0x00, "00")      |                    |
+| 12     | 2      | ZF0                  | CANFDX(0x01) = 1   |
+|        |        |                      | CANOVIO(0x02) = 1  |
+|        |        |                      | ESCCTL(0x40) = 0/1 |
+| 14     | 4      | 16bit CRC            | 4char = 16bit      |
+|--------|--------|----------------------|--------------------|
+| 18     | 1      | CR (0x0D)            | [#889][#889]       |
+| 19     | 1      | LF\|0x80 (0x8A)      |                    |
+| 20     | 1      | XON (0x11)           |                    |
 
-- Tera Term: ZF0,ZF1,ZF2,ZF3 になにもセットしない
+Tera Term
+- ESCCTL=1 when TERATERM.INI ZmodemEscCtl=ON
 
 [#889]:https://github.com/TeraTermProject/teraterm/issues/889
 
-### ZRINIT(0x01)
+#### ZRINIT(0x01)
 
 HEX Header
 
@@ -120,8 +183,8 @@ HEX Header
 | 2      | 1      | ZDLE (0x18)         |                    |
 | 3      | 1      | ZHEX (0x42, "B")    | Hex Header         |
 | 4      | 2      | ZRINIT (0x01, "01") |                    |
-| 6      | 2      | ZF3(0x00, "00")     |                    |
-| 8      | 2      | ZF2(0x00, "00")     |                    |
+| 6      | 2      | ZF3(0x00, "00")     | MaxDataLen Low     |
+| 8      | 2      | ZF2(0x00, "00")     | MaxDataLen High    |
 | 10     | 2      | ZF1(0x00, "00")     |                    |
 | 12     | 2      | ZF0(0x??, "??")     | 0bit(0x01) CANFDX  |
 |        |        |                     | 1bit(0x02) CANOVIO |
@@ -132,9 +195,41 @@ HEX Header
 | 19     | 1      | LF\|0x80 (0x8A)     |                    |
 | 20     | 1      | XON (0x11)          |                    |
 
-- Tera Term: ZF0 に値をセットする
+#### ZSINIT(0x02)
 
-### ZFILE(0x04)
+(Binary header)
+
+| offset | length | means             | remark                    |
+|--------|--------|-------------------|---------------------------|
+| 0      | 1      | ZPAD (0x2A, "\*") |                           |
+| 1      | 1      | ZDLE (0x18)       |                           |
+| 2      | 1      | ZBIN (0x41, "A")  | Bin Header                |
+| 3      | 1      | ZSINIT (0x02)     |                           |
+| 4      | 1      | 0x00              |                           |
+| 5      | 1      | 0x00              |                           |
+| 6      | 1      | 0x00              |                           |
+| 7      | 1      | 0x00              |                           |
+|        |        | 0x40 (ESCCTL = 1) | HEX Header is used        |
+|        |        | 0x80 (ESC8 = 1)   | Tera Term not implimented |
+| 8      | 2      | 16bit CRC         | 2byte = 16bit             |
+
+#### ZACK(0x03)
+
+(Binary header)
+
+| offset | length | means             | remark        |
+|--------|--------|-------------------|---------------|
+| 0      | 1      | ZPAD (0x2A, "\*") |               |
+| 1      | 1      | ZDLE (0x18)       |               |
+| 2      | 1      | ZBIN (0x41, "A")  | Bin Header    |
+| 3      | 1      | ZDATA (0x03)      |               |
+| 4      | 1      | 0x00              |               |
+| 5      | 1      | 0x00              |               |
+| 6      | 1      | 0x00              |               |
+| 7      | 1      | 0x00              |               |
+| 8      | 2      | 16bit CRC         | 2byte = 16bit |
+
+#### ZFILE(0x04)
 
 Binary/Hex Header
 
@@ -159,9 +254,9 @@ Binary/Hex Header
 | ?      | ?      | FILE MODE         | "[0-7]+" %lo (UNIX由来)                  |
 | ?      | ?      | 0x00              | terminator                               |
 
-- MODIFICATION DATE,FILE MODE is option
+- MODIFICATION DATE and FILE MODE is option
 
-### ZRPOS(0x09)
+#### ZRPOS(0x09)
 
 HEX header
 
@@ -180,7 +275,7 @@ HEX header
 | 19     | 1      | LF\|0x80 (0x8A)    |                         |
 | 20     | 1      | XON (0x11)         |                         |
 
-### ZDATA(0x0A)
+#### ZDATA(0x0A)
 
 Binary header
 
@@ -202,7 +297,7 @@ Binary header
 |        |        | ZCRCW (0x6B, 'k') | sender waits response (Wait?)  |
 | 2      | 2      | CRC 16bit         |                                |
 
-### ZEOF(0x0B)
+#### ZEOF(0x0B)
 
 Binary header
 
@@ -215,7 +310,7 @@ Binary header
 | 4      | 4      | ?? ?? ?? ??       | file length, little endian |
 | 8      | 2      | 16bit CRC         | 2byte = 16bit              |
 
-### ZFIN(0x08)
+#### ZFIN(0x08)
 
 Binary header
 
