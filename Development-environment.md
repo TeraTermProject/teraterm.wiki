@@ -28,7 +28,7 @@ http://cygwin.com/ml/cygwin/2013-02/msg00073.html
 |2019|16.0|1920|14.2|v10|
 |2022|17.0|1930|14.3|v10|
 
-### Visual Studio の動作する環境
+### Visual Studio が動作する環境
 
 |    |XP|Vista|7|8|8.1|10|11|
 |----|--|-----|-|-|---|--|--|
@@ -42,13 +42,15 @@ http://cygwin.com/ml/cygwin/2013-02/msg00073.html
 |2017|×|×|○|×|○|○|-|
 |2019|×|×|○|×|○|○|-|
 |2022|×|×|×|×|×|○|○|
+|2026|×|×|×|×|×|○|○|
 
 https://www.microsoft.com/ja-jp/dev/support/tools.aspx<br>
 http://www.microsoft.com/ja-jp/download/details.aspx?id=40763<br>
 https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<br>
+https://learn.microsoft.com/en-us/visualstudio/releases/2026/vs-system-requirements<br>
 特定のマイナーバージョンの Visual Studio Community Edition をインストールする方法 [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html)
 
-### Visual Studio でビルドしたバイナリの動作する環境
+### Visual Studio でビルドしたバイナリが動作する環境
 
 |    |95|98|Me|NT 4.0|2000|XP|Vista|7|8|10|11|
 |----|--|--|--|------|----|--|-----|-|-|--|--|
@@ -62,6 +64,7 @@ https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<
 |2017|×|×|×|×|×|○*|○|○|○|○|-|
 |2019|×|×|×|×|×|×|○|○|○|○|-|
 |2022|×|×|×|×|×|×|×|○|○|○|○|
+|2026|×|×|×|×|×|×|×|×|×|○|○|
 
 *XP 用の Platfotm Toolset を選択する必要がある
 
@@ -75,6 +78,7 @@ https://docs.microsoft.com/en-us/visualstudio/releases/2022/system-requirements<
 - https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-compatibility-vs
 - https://docs.microsoft.com/en-us/visualstudio/releases/2019/compatibility
 - https://docs.microsoft.com/en-us/visualstudio/releases/2022/compatibility
+- https://learn.microsoft.com/en-us/visualstudio/releases/2026/compatibility
 
 ※Tera Term 4 では Windows 95 で動作するバイナリを Visual Studio 2005 で生成するよう工夫している<br>
 https://ttssh2.osdn.jp/manual/4/ja/reference/sourcecode.html#compatibility
