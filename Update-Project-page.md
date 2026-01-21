@@ -36,7 +36,7 @@
                                                |
 +-------------------------------------------+  |
 | TeraTermProject/TeraTermProject.github.io |  |
-|   [git repository     ] <--------------------+
+|   [git repository] <-------------------------+
 |     /                                     | https://teratermproject.github.io/
 |     /manual/5/en                          |
 |     /manual/5/ja                          |
