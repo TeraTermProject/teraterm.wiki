@@ -1,4 +1,79 @@
 # Chocolatey
+Tera Term 5.4.0 以降
+
+## 更新手順
+
+(1) branchの作成
+
+```
+git switch master
+git pull --rebase
+git checkout -b teraterm-5.5.2
+```
+
+(2) teraterm/teraterm.nuspec を変更
+
+- バージョン: &lt;version&gt;
+- 変更履歴: &lt;releaseNotes&gt;
+  - 今回の修正分のみを記述（英語）
+- copyright year: &lt;copyright&gt;
+  - その年の最初のリリース時のみ
+
+(3) teraterm/tools/chocolateyinstall.ps1 を変更
+
+- $url 
+- $checksum
+- $url64
+- $checksum64
+
+(4) パッケージを作成
+
+```
+cd teraterm
+choco pack
+```
+
+teraterm\teraterm5.5.5.2.nupkg が出力される
+
+(5) インストールをテスト
+
+```
+sudo choco upgrade teraterm5 -s . --version 5.5.2 -y
+```
+
+C:\ProgramData\Chocolatey\logs\choco.summary.log を確認する。
+
+Tera Term の起動確認
+
+```
+sudo choco uninstall teraterm5 -y
+sudo choco install teraterm5 -s . -y
+```
+
+(6) 作成したパッケージを chocolatey へ push
+
+```
+choco push teraterm5.5.5.2.nupkg --source="'https://push.chocolatey.org/'"
+```
+
+(7) commit & push
+
+```
+git add -u
+git commit -m "Tera Term 5.5.2"
+git tag v5.5.2
+git push origin teraterm-5.5.2
+git push origin --tags
+git switch master
+git merge teraterm-5.5.2
+git push
+git switch master
+```
+
+master が進んでいないので、このマージは Fast-forward になります。
+
+# 古い記述
+Tera Term 5.3 まで
 
 ## 使用するバージョン
 Chocolatey 1.4.0 を用いる。
