@@ -1,5 +1,6 @@
 # Chocolatey
-Tera Term 5.4.0 以降
+
+Tera Term 5.4.0 以降は x.x.x 形式にしたので Chocolatey の最新バージョンを使用できる。
 
 ## 更新手順
 
@@ -38,14 +39,16 @@ teraterm\teraterm5.5.5.2.nupkg が出力される
 (5) インストールをテスト
 
 ```
+// 更新インストールの確認
 sudo choco upgrade teraterm5 -s . --version 5.5.2 -y
 ```
 
 C:\ProgramData\Chocolatey\logs\choco.summary.log を確認する。
 
-Tera Term の起動確認
+Tera Term の起動を確認する。
 
 ```
+// アンインストールと新規インストールの確認
 sudo choco uninstall teraterm5 -y
 sudo choco install teraterm5 -s . -y
 ```
