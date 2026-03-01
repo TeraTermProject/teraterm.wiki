@@ -70,7 +70,6 @@ git push origin --tags
 git switch master
 git merge teraterm-5.5.2
 git push
-git switch master
 ```
 
 master が進んでいないので、このマージは Fast-forward になります。
