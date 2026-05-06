@@ -1,6 +1,6 @@
 # Chocolatey
 
-Tera Term 5.4.0 以降は x.x.x 形式にしたので Chocolatey の最新バージョンを使用できる。
+Tera Term 5.4.0 以降は x.x.x 形式にしたので Chocolatey の最新バージョンを使用できる。[*](#使用するバージョン)
 
 ## 更新手順
 
@@ -16,7 +16,8 @@ git checkout -b teraterm-5.5.2
 
 - バージョン: &lt;version&gt;
 - 変更履歴: &lt;releaseNotes&gt;
-  - 今回の修正分のみを記述（英語）
+  - 今回のリリースのURLを記述する
+    - リリースには変更履歴のサマリーがあり、さらに about/history.html へのリンクがある
 - copyright year: &lt;copyright&gt;
   - その年の最初のリリース時のみ
 
