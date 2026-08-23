@@ -1,4 +1,4 @@
-# 開発環境
+﻿# 開発環境
 
 ## Cygterm
 ### Cygterm+ をコンパイルする Cygwin のバージョンと、Cygterm+ 動作させる Cygwin のバージョン
@@ -27,6 +27,7 @@ http://cygwin.com/ml/cygwin/2013-02/msg00073.html
 |2017|15.0|1910|14.1|v10|
 |2019|16.0|1920|14.2|v10|
 |2022|17.0|1930|14.3|v10|
+|2026|18.0|1950|14.5|v10|
 
 ### Visual Studio が動作する環境
 
@@ -159,8 +160,9 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 - Visual Studio 2019 の細かいバージョンを指定した環境構築のしかた
   [ttssh2-dev 371](https://osdn.net/projects/ttssh2/lists/archive/dev/2022-April/000370.html)
 
-## Microsoft による Windows サポート
+## Microsoft によるサポート
 
+### Windows
 |Windows|サポート終了|
 |-------|------------|
 |95|2001/12/31|
@@ -174,3 +176,11 @@ http://msdn.microsoft.com/ja-jp/library/5z097dxa.aspx
 |8.1|2023/1/10|
 |10|2025/10/14|
 |11||
+
+### Visual Studio
+
+| Product name | サポート終了日                       |
+|--------------|--------------------------------------|
+| 2019         | 2024/4/9 (メインストリームの終了日)  |
+| 2022         | 2027/1/12 (メインストリームの終了日) |
+| 2026         | 2027/11/9                            |
