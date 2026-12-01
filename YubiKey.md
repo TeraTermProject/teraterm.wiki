@@ -16,7 +16,7 @@
   </tr>
   <tr>
     <td>YubiKey Bio</td>
-    <td>指紋<br>指紋タッチ</td>
+    <td>USB<br>指紋タッチ</td>
     <td>iii</td>
   </tr>
 </table>
@@ -63,7 +63,7 @@
   </tr>
 </table>
 
-鍵の種類・署名方式が sh-ecdsa-sha2-nistp256@openssh.com または sk-ssh-ed25519@openssh.com しか選べない。
+鍵の種類・署名方式が sk-ecdsa-sha2-nistp256@openssh.com または sk-ssh-ed25519@openssh.com しか選べない。
 
 ### PIV 鍵
 
