@@ -74,8 +74,8 @@
 | --pin-policy＼--touch-policy  | NEVER | ALWAYS | CACHED | 備考 |
 |-|-|-|-|-|
 | NEVER | イ. 刺さっているだけで通る？危険？ | ロ. タッチだけで通るので危険？ | ハ. ← | 9e の default |
-| ONCE | ハ. | ニ. この辺を使う？ | ホ. | 9a の default |
-| ALWAYS | ヘ. | ト. | チ. | 9c の default |
+| ONCE | ニ. | ホ. この辺を使う？ | ヘ. | 9a の default |
+| ALWAYS | ト. | チ. | リ. | 9c の default |
 
 鍵の種類は sk- ではない種類となる。そのため従来の TTSSH でも使える。<br>
 鍵の種類は rsa, ecdsa, ed25519 などいろいろ使える。
