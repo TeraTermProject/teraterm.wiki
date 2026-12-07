@@ -6,6 +6,7 @@
 | OpenSSH 4.2- | RSA | 2048 | 2005-09-01 |
 | OpenSSH 8.0- | RSA | 3072 | 2019-04-17 |
 | OpenSSH 9.5- | Ed25519 | 256 | 2023-10-04 |
+| OpenSSH 10.7-?<br>[commit/5b63da2](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) | ECDSA | 384 |  | 
 | PuTTYgen -0.62 | RSA | 1024 | |
 | PuTTYgen 0.63- | RSA | 2048 | 2013-08-06 |
 | RLogin -2.25.2 | RSA| 2048 |  |
